@@ -2,6 +2,22 @@
   "venue_id": 107565,
   "checkins": [
     {
+      "checkin_id": 1618737491,
+      "created_at": "Mon, 30 Nov 2026 11:07:59 +0000",
+      "user": "craigmoro",
+      "checkin_comment": "",
+      "beer_name": "Beechworth Pale Ale",
+      "beer_id": 13726,
+      "beer_label": "https://assets.untappd.com/site/beer_logos/beer-13726_aaa93_sm.jpeg",
+      "beer_style": "Pale Ale - American",
+      "beer_abv": 4.6,
+      "beer_auth_rating": null,
+      "beer_active": 1,
+      "brewery_name": "Bridge Road Brewers",
+      "brewery_id": 3174,
+      "rating": 3.8
+    },
+    {
       "checkin_id": 1618736059,
       "created_at": "Mon, 30 Nov 2026 10:07:11 +0000",
       "user": "jimbone",
