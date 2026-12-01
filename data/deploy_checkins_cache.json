@@ -2,6 +2,38 @@
   "venue_id": 107565,
   "checkins": [
     {
+      "checkin_id": 1618902415,
+      "created_at": "Tue, 01 Dec 2026 22:20:00 +0000",
+      "user": "charlie2000",
+      "checkin_comment": "Good funky",
+      "beer_name": "Bling India Pale Ale",
+      "beer_id": 20844,
+      "beer_label": "https://assets.untappd.com/site/beer_logos/beer-20844_36848_sm.jpeg",
+      "beer_style": "IPA - English",
+      "beer_abv": 5.8,
+      "beer_auth_rating": null,
+      "beer_active": 1,
+      "brewery_name": "Bridge Road Brewers",
+      "brewery_id": 3174,
+      "rating": 3.25
+    },
+    {
+      "checkin_id": 1618902233,
+      "created_at": "Tue, 01 Dec 2026 22:18:50 +0000",
+      "user": "charlie2000",
+      "checkin_comment": "Fine",
+      "beer_name": "New",
+      "beer_id": 5922,
+      "beer_label": "https://assets.untappd.com/site/beer_logos/beer-5922_9c1b5_sm.jpeg",
+      "beer_style": "Lager - Pale",
+      "beer_abv": 4.6,
+      "beer_auth_rating": null,
+      "beer_active": 1,
+      "brewery_name": "Tooheys Brewing",
+      "brewery_id": 13905,
+      "rating": 3
+    },
+    {
       "checkin_id": 1618822326,
       "created_at": "Tue, 01 Dec 2026 06:42:45 +0000",
       "user": "coreymch",
