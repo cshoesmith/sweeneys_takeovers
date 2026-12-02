@@ -2,6 +2,22 @@
   "venue_id": 107565,
   "checkins": [
     {
+      "checkin_id": 1618941179,
+      "created_at": "Wed, 02 Dec 2026 06:04:14 +0000",
+      "user": "jimmy-swings",
+      "checkin_comment": "No tasting notes from the brewer, and bugger-all evidence left from us. Two empty glasses and not a word of criticism. I believe that’s what they call a successful peer review.",
+      "beer_name": "NSW Pro Am American Pale Ale",
+      "beer_id": 7610260,
+      "beer_label": "https://assets.untappd.com/site/assets/images/temp/badge-beer-default.png",
+      "beer_style": "Pale Ale - American",
+      "beer_abv": 5.9,
+      "beer_auth_rating": null,
+      "beer_active": 1,
+      "brewery_name": "Bridge Road Brewers",
+      "brewery_id": 3174,
+      "rating": 3.9
+    },
+    {
       "checkin_id": 1618940313,
       "created_at": "Wed, 02 Dec 2026 05:25:28 +0000",
       "user": "Papicool",
