@@ -2,6 +2,22 @@
   "venue_id": 107565,
   "checkins": [
     {
+      "checkin_id": 1618926054,
+      "created_at": "Wed, 02 Dec 2026 01:29:06 +0000",
+      "user": "fogal",
+      "checkin_comment": "",
+      "beer_name": "Dave's Red Ale",
+      "beer_id": 6035187,
+      "beer_label": "https://assets.untappd.com/site/beer_logos/beer-6035187_ab21f_sm.jpeg",
+      "beer_style": "Red Ale - American Amber / Red",
+      "beer_abv": 5.1,
+      "beer_auth_rating": null,
+      "beer_active": 1,
+      "brewery_name": "Bridge Road Brewers",
+      "brewery_id": 3174,
+      "rating": 4
+    },
+    {
       "checkin_id": 1618902415,
       "created_at": "Tue, 01 Dec 2026 22:20:00 +0000",
       "user": "charlie2000",
