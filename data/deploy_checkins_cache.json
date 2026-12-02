@@ -2,6 +2,38 @@
   "venue_id": 107565,
   "checkins": [
     {
+      "checkin_id": 1618942861,
+      "created_at": "Wed, 02 Dec 2026 07:26:02 +0000",
+      "user": "Namarrgon",
+      "checkin_comment": "",
+      "beer_name": "Dave's Red Ale",
+      "beer_id": 6035187,
+      "beer_label": "https://assets.untappd.com/site/beer_logos/beer-6035187_ab21f_sm.jpeg",
+      "beer_style": "Red Ale - American Amber / Red",
+      "beer_abv": 5.1,
+      "beer_auth_rating": null,
+      "beer_active": 1,
+      "brewery_name": "Bridge Road Brewers",
+      "brewery_id": 3174,
+      "rating": 3.75
+    },
+    {
+      "checkin_id": 1618942586,
+      "created_at": "Wed, 02 Dec 2026 07:13:41 +0000",
+      "user": "Namarrgon",
+      "checkin_comment": "",
+      "beer_name": "Strata DDH Hazy",
+      "beer_id": 6808184,
+      "beer_label": "https://assets.untappd.com/site/beer_logos/beer-6808184_b4372_sm.jpeg",
+      "beer_style": "IPA - New England / Hazy",
+      "beer_abv": 6.6,
+      "beer_auth_rating": null,
+      "beer_active": 1,
+      "brewery_name": "Bridge Road Brewers",
+      "brewery_id": 3174,
+      "rating": 4
+    },
+    {
       "checkin_id": 1618941179,
       "created_at": "Wed, 02 Dec 2026 06:04:14 +0000",
       "user": "jimmy-swings",
