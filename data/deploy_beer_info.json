@@ -5644,6 +5644,19 @@
     "rating_count": 486,
     "brewery_name": "The Coastal Brewing Company"
   },
+  "6755803": {
+    "beer_id": 6755803,
+    "beer_name": "Redstone Dubbel",
+    "beer_label": "https://assets.untappd.com/site/beer_logos/beer-6755803_bf75e_sm.jpeg",
+    "beer_label_hd": "https://assets.untappd.com/site/beer_logos_hd/beer-6755803_bf75e_hd.jpeg",
+    "beer_style": "Belgian Dubbel",
+    "beer_abv": 7.4,
+    "beer_ibu": 0,
+    "beer_description": "The winning beer from The Coastal Brewing Company 2026 home brew competition. Beer designed by Brad McCarron.",
+    "rating_score": 3.94677,
+    "rating_count": 62,
+    "brewery_name": "The Coastal Brewing Company"
+  },
   "2280298": {
     "beer_id": 2280298,
     "beer_name": "Treachery XPA",

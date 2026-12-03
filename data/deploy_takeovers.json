@@ -11112,9 +11112,9 @@
     "breweries": [
       "The Coastal Brewing Company"
     ],
-    "checkins": 17,
+    "checkins": 18,
     "unique_beers": 10,
-    "total_checkins_that_week": 17,
+    "total_checkins_that_week": 18,
     "share_pct": 100.0,
     "beers": [
       "Booti KNEIPA",
@@ -11235,7 +11235,13 @@
         "beer_label": "https://assets.untappd.com/site/beer_logos/beer-6755803_bf75e_sm.jpeg",
         "beer_style": "Belgian Dubbel",
         "beer_abv": 7.4,
-        "beer_auth_rating": null
+        "beer_auth_rating": null,
+        "beer_label_hd": "https://assets.untappd.com/site/beer_logos_hd/beer-6755803_bf75e_hd.jpeg",
+        "beer_ibu": 0,
+        "beer_description": "The winning beer from The Coastal Brewing Company 2026 home brew competition. Beer designed by Brad McCarron.",
+        "rating_score": 3.94677,
+        "rating_count": 62,
+        "brewery_name": "The Coastal Brewing Company"
       },
       {
         "beer_id": 2280298,
