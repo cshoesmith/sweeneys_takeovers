@@ -5617,6 +5617,19 @@
     "rating_count": 6,
     "brewery_name": "The Coastal Brewing Company"
   },
+  "6222961": {
+    "beer_id": 6222961,
+    "beer_name": "East33 Oyster Stout",
+    "beer_label": "https://assets.untappd.com/site/beer_logos/beer-6222961_a2a85_sm.jpeg",
+    "beer_label_hd": "https://assets.untappd.com/site/beer_logos_hd/beer-6222961_a0642_hd.jpeg",
+    "beer_style": "Stout - Oyster",
+    "beer_abv": 5.3,
+    "beer_ibu": 0,
+    "beer_description": "Oatmeal stout brewed with Oysters from East33",
+    "rating_score": 3.76543,
+    "rating_count": 81,
+    "brewery_name": "The Coastal Brewing Company"
+  },
   "4346771": {
     "beer_id": 4346771,
     "beer_name": "Hearts Point NEPA",
