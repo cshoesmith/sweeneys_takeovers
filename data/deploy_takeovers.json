@@ -11112,13 +11112,14 @@
     "breweries": [
       "The Coastal Brewing Company"
     ],
-    "checkins": 3,
-    "unique_beers": 2,
-    "total_checkins_that_week": 3,
+    "checkins": 4,
+    "unique_beers": 3,
+    "total_checkins_that_week": 4,
     "share_pct": 100.0,
     "beers": [
       "Devils Munich Helles Lager",
-      "Hearts Point NEPA"
+      "Hearts Point NEPA",
+      "Treachery XPA"
     ],
     "beer_details": [
       {
@@ -11149,6 +11150,20 @@
         "brewery_name": "The Coastal Brewing Company",
         "brewery_country": "Australia",
         "beer_page_url": "https://untappd.com/b/the-coastal-brewing-company-hearts-point-nepa/4346771"
+      },
+      {
+        "beer_id": 2280298,
+        "beer_name": "Treachery XPA",
+        "beer_label": "https://assets.untappd.com/site/beer_logos/beer-2280298_2304e_sm.jpeg",
+        "beer_style": "Pale Ale - New Zealand",
+        "beer_abv": 4.5,
+        "beer_auth_rating": null,
+        "beer_label_hd": "https://assets.untappd.com/site/beer_logos_hd/beer-2280298_de866_hd.jpeg",
+        "beer_ibu": 0,
+        "beer_description": "Treachery is a 4.5% eXtra Pale Ale that defies traditional beer styles. The X could stand for eXtra hops, eXtra fruity, eXtra pale or eXperimental (or all of the above!)\r\nThe addition of rolled oats along with a LOT of New Zealand hops make this hazy XPA a super smooth drink with a fantastic tropical fruit / passion fruit character.",
+        "rating_score": 3.55631,
+        "rating_count": 737,
+        "brewery_name": "The Coastal Brewing Company"
       }
     ],
     "source": "heuristic",
@@ -11158,7 +11173,7 @@
         "display_name": "Darren Apitz",
         "avatar_url": "https://untappd.s3.amazonaws.com/profile/dedcbb386e1153ea9c46341ee1a0aa32_thumb.jpg",
         "checked": 0,
-        "total": 2,
+        "total": 3,
         "pct": 0.0,
         "day_counts": [
           0,
@@ -11173,7 +11188,7 @@
         "display_name": "Doc",
         "avatar_url": "https://assets.untappd.com/profile/12ac9bed5bacc11729f5f1cc1e14025c_300x300.jpg",
         "checked": 0,
-        "total": 2,
+        "total": 3,
         "pct": 0.0,
         "day_counts": [
           0,
@@ -11188,7 +11203,7 @@
         "display_name": "Willy",
         "avatar_url": "https://untappd.s3.amazonaws.com/profile/69653f0b5f18fb5dc9818ab7fc7d62c3_thumb.JPG",
         "checked": 0,
-        "total": 2,
+        "total": 3,
         "pct": 0.0,
         "day_counts": [
           0,
@@ -11203,7 +11218,7 @@
         "display_name": "Jimmy Swings",
         "avatar_url": "https://assets.untappd.com/profile/2aebee39cee3d45b495150c44eb6dd97_300x300.jpg",
         "checked": 0,
-        "total": 2,
+        "total": 3,
         "pct": 0.0,
         "day_counts": [
           0,
@@ -11218,7 +11233,7 @@
         "display_name": "Chris S",
         "avatar_url": "https://assets.untappd.com/profile/9f6572f935833e212595d33af5d8e0bc_300x300.jpg",
         "checked": 0,
-        "total": 2,
+        "total": 3,
         "pct": 0.0,
         "day_counts": [
           0,
@@ -11233,7 +11248,7 @@
         "display_name": "Wardy",
         "avatar_url": "https://assets.untappd.com/profile/2caea8705d6907872756375e01ff15bb_300x300.jpg",
         "checked": 0,
-        "total": 2,
+        "total": 3,
         "pct": 0.0,
         "day_counts": [
           0,
@@ -11248,7 +11263,7 @@
         "display_name": "Alen Pivo",
         "avatar_url": "https://assets.untappd.com/profile/137e84f4ad15bde4679712262e367639_300x300.jpg",
         "checked": 0,
-        "total": 2,
+        "total": 3,
         "pct": 0.0,
         "day_counts": [
           0,

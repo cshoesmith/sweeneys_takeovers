@@ -5577,5 +5577,18 @@
     "brewery_name": "The Coastal Brewing Company",
     "brewery_country": "Australia",
     "beer_page_url": "https://untappd.com/b/the-coastal-brewing-company-hearts-point-nepa/4346771"
+  },
+  "2280298": {
+    "beer_id": 2280298,
+    "beer_name": "Treachery XPA",
+    "beer_label": "https://assets.untappd.com/site/beer_logos/beer-2280298_2304e_sm.jpeg",
+    "beer_label_hd": "https://assets.untappd.com/site/beer_logos_hd/beer-2280298_de866_hd.jpeg",
+    "beer_style": "Pale Ale - New Zealand",
+    "beer_abv": 4.5,
+    "beer_ibu": 0,
+    "beer_description": "Treachery is a 4.5% eXtra Pale Ale that defies traditional beer styles. The X could stand for eXtra hops, eXtra fruity, eXtra pale or eXperimental (or all of the above!)\r\nThe addition of rolled oats along with a LOT of New Zealand hops make this hazy XPA a super smooth drink with a fantastic tropical fruit / passion fruit character.",
+    "rating_score": 3.55631,
+    "rating_count": 737,
+    "brewery_name": "The Coastal Brewing Company"
   }
 }
