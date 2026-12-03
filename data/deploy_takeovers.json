@@ -11112,15 +11112,19 @@
     "breweries": [
       "The Coastal Brewing Company"
     ],
-    "checkins": 10,
-    "unique_beers": 6,
-    "total_checkins_that_week": 10,
+    "checkins": 17,
+    "unique_beers": 10,
+    "total_checkins_that_week": 17,
     "share_pct": 100.0,
     "beers": [
       "Booti KNEIPA",
+      "Cherry Tree Lane Cherry Sour",
+      "Coomba Czech Dark Lager",
       "Dara Dank DIPA",
       "Devils Munich Helles Lager",
       "Hearts Point NEPA",
+      "Mungo Mango IPA",
+      "Redstone Dubbel",
       "Treachery XPA",
       "Very 27"
     ],
@@ -11138,6 +11142,35 @@
         "rating_score": 3.80554,
         "rating_count": 695,
         "brewery_name": "The Coastal Brewing Company"
+      },
+      {
+        "beer_id": 7628181,
+        "beer_name": "Cherry Tree Lane Cherry Sour",
+        "beer_label": "https://assets.untappd.com/site/beer_logos/beer-7628181_c6463_sm.jpeg",
+        "beer_style": "Sour - Fruited",
+        "beer_abv": 4.8,
+        "beer_auth_rating": null,
+        "beer_label_hd": "https://assets.untappd.com/site/beer_logos_hd/beer-7628181_c6463_hd.jpeg",
+        "beer_ibu": 0,
+        "beer_description": "A vibrant cherry sour bursting with juicy, real cherry flavour.\r\n\r\nTart, refreshing and beautifully balanced, with a punchy fruit hit and a crisp, tangy finish that keeps you coming back for more.",
+        "rating_score": 0,
+        "rating_count": 7,
+        "brewery_name": "The Coastal Brewing Company"
+      },
+      {
+        "beer_id": 5303951,
+        "beer_name": "Coomba Czech Dark Lager",
+        "beer_label": "https://assets.untappd.com/site/beer_logos/beer-5303951_b7084_sm.jpeg",
+        "beer_style": "Lager - Tmavé (Czech Dark)",
+        "beer_abv": 5.1,
+        "beer_auth_rating": null,
+        "beer_label_hd": "https://assets.untappd.com/site/beer_logos_hd/beer-5303951_51a26_hd.jpeg",
+        "beer_ibu": 0,
+        "rating_score": 3.71679,
+        "rating_count": 137,
+        "brewery_name": "The Coastal Brewing Company",
+        "brewery_country": "Australia",
+        "beer_page_url": "https://untappd.com/b/the-coastal-brewing-company-coomba-czech-dark-lager/5303951"
       },
       {
         "beer_id": 3996584,
@@ -11183,6 +11216,28 @@
         "beer_page_url": "https://untappd.com/b/the-coastal-brewing-company-hearts-point-nepa/4346771"
       },
       {
+        "beer_id": 3978746,
+        "beer_name": "Mungo Mango IPA",
+        "beer_label": "https://assets.untappd.com/site/beer_logos/beer-3978746_213c0_sm.jpeg",
+        "beer_style": "IPA - Milkshake",
+        "beer_abv": 6.3,
+        "beer_auth_rating": null,
+        "beer_label_hd": "https://assets.untappd.com/site/beer_logos_hd/beer-3978746_065b8_hd.jpeg",
+        "beer_ibu": 0,
+        "beer_description": "This bright and juicy IPA is packed with mango as well as citra and mosaic hops! Named after Mungo Brush in the south of the Barrington Coast region, it is perfect for a summers day. Contains lactose.",
+        "rating_score": 3.84105,
+        "rating_count": 486,
+        "brewery_name": "The Coastal Brewing Company"
+      },
+      {
+        "beer_id": 6755803,
+        "beer_name": "Redstone Dubbel",
+        "beer_label": "https://assets.untappd.com/site/beer_logos/beer-6755803_bf75e_sm.jpeg",
+        "beer_style": "Belgian Dubbel",
+        "beer_abv": 7.4,
+        "beer_auth_rating": null
+      },
+      {
         "beer_id": 2280298,
         "beer_name": "Treachery XPA",
         "beer_label": "https://assets.untappd.com/site/beer_logos/beer-2280298_2304e_sm.jpeg",
@@ -11218,7 +11273,7 @@
         "display_name": "Darren Apitz",
         "avatar_url": "https://untappd.s3.amazonaws.com/profile/dedcbb386e1153ea9c46341ee1a0aa32_thumb.jpg",
         "checked": 0,
-        "total": 6,
+        "total": 10,
         "pct": 0.0,
         "day_counts": [
           0,
@@ -11233,7 +11288,7 @@
         "display_name": "Doc",
         "avatar_url": "https://assets.untappd.com/profile/12ac9bed5bacc11729f5f1cc1e14025c_300x300.jpg",
         "checked": 0,
-        "total": 6,
+        "total": 10,
         "pct": 0.0,
         "day_counts": [
           0,
@@ -11248,7 +11303,7 @@
         "display_name": "Willy",
         "avatar_url": "https://untappd.s3.amazonaws.com/profile/69653f0b5f18fb5dc9818ab7fc7d62c3_thumb.JPG",
         "checked": 0,
-        "total": 6,
+        "total": 10,
         "pct": 0.0,
         "day_counts": [
           0,
@@ -11263,7 +11318,7 @@
         "display_name": "Jimmy Swings",
         "avatar_url": "https://assets.untappd.com/profile/2aebee39cee3d45b495150c44eb6dd97_300x300.jpg",
         "checked": 0,
-        "total": 6,
+        "total": 10,
         "pct": 0.0,
         "day_counts": [
           0,
@@ -11278,7 +11333,7 @@
         "display_name": "Chris S",
         "avatar_url": "https://assets.untappd.com/profile/9f6572f935833e212595d33af5d8e0bc_300x300.jpg",
         "checked": 0,
-        "total": 6,
+        "total": 10,
         "pct": 0.0,
         "day_counts": [
           0,
@@ -11293,7 +11348,7 @@
         "display_name": "Wardy",
         "avatar_url": "https://assets.untappd.com/profile/2caea8705d6907872756375e01ff15bb_300x300.jpg",
         "checked": 0,
-        "total": 6,
+        "total": 10,
         "pct": 0.0,
         "day_counts": [
           0,
@@ -11308,7 +11363,7 @@
         "display_name": "Alen Pivo",
         "avatar_url": "https://assets.untappd.com/profile/137e84f4ad15bde4679712262e367639_300x300.jpg",
         "checked": 0,
-        "total": 6,
+        "total": 10,
         "pct": 0.0,
         "day_counts": [
           0,
