@@ -2,6 +2,22 @@
   "venue_id": 107565,
   "checkins": [
     {
+      "checkin_id": 1619061930,
+      "created_at": "Thu, 03 Dec 2026 01:34:56 +0000",
+      "user": "Naughty_Nobby",
+      "checkin_comment": "",
+      "beer_name": "Hearts Point NEPA",
+      "beer_id": 4346771,
+      "beer_label": "https://assets.untappd.com/site/beer_logos/beer-4346771_fd629_sm.jpeg",
+      "beer_style": "Pale Ale - New England / Hazy",
+      "beer_abv": 5.4,
+      "beer_auth_rating": null,
+      "beer_active": 1,
+      "brewery_name": "The Coastal Brewing Company",
+      "brewery_id": 315697,
+      "rating": 4
+    },
+    {
       "checkin_id": 1618945994,
       "created_at": "Wed, 02 Dec 2026 09:58:45 +0000",
       "user": "callum_smith_3287",
