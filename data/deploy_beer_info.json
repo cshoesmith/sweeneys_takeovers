@@ -5644,6 +5644,20 @@
     "rating_count": 486,
     "brewery_name": "The Coastal Brewing Company"
   },
+  "7679485": {
+    "beer_id": 7679485,
+    "beer_name": "Razorback Double Red IPA",
+    "beer_label": "https://assets.untappd.com/site/beer_logos/beer-7679485_74974_sm.jpeg",
+    "beer_label_hd": "https://assets.untappd.com/site/beer_logos_hd/beer-7679485_74974_hd.jpeg",
+    "beer_style": "IPA - Red",
+    "beer_abv": 8.3,
+    "beer_ibu": 0,
+    "rating_score": 0,
+    "rating_count": 7,
+    "brewery_name": "The Coastal Brewing Company",
+    "brewery_country": "Australia",
+    "beer_page_url": "https://untappd.com/b/the-coastal-brewing-company-razorback-double-red-ipa/7679485"
+  },
   "6755803": {
     "beer_id": 6755803,
     "beer_name": "Redstone Dubbel",
