@@ -11105,5 +11105,159 @@
         "rank": 7
       }
     ]
+  },
+  {
+    "date": "2026-12-03",
+    "brewery": "The Coastal Brewing Company",
+    "breweries": [
+      "The Coastal Brewing Company"
+    ],
+    "checkins": 3,
+    "unique_beers": 2,
+    "total_checkins_that_week": 3,
+    "share_pct": 100.0,
+    "beers": [
+      "Devils Munich Helles Lager",
+      "Hearts Point NEPA"
+    ],
+    "beer_details": [
+      {
+        "beer_id": 7628180,
+        "beer_name": "Devils Munich Helles Lager",
+        "beer_label": "https://assets.untappd.com/site/beer_logos/beer-7628180_42b6d_sm.jpeg",
+        "beer_style": "Lager - Helles",
+        "beer_abv": 4.5,
+        "beer_auth_rating": null,
+        "beer_label_hd": "https://assets.untappd.com/site/beer_logos_hd/beer-7628180_42b6d_hd.jpeg",
+        "beer_ibu": 0,
+        "beer_description": "A crisp, golden Munich Helles with smooth malt sweetness, delicate bready notes and a touch of honey, balanced by the gentle floral spice of Hallertau Mittelfrüh hops. Clean, refreshing and effortlessly drinkable at 4.5%.\r\n\r\nNamed after Devils Hole lookout and picnic area in the Barrington Tops National Park.",
+        "rating_score": 0,
+        "rating_count": 6,
+        "brewery_name": "The Coastal Brewing Company"
+      },
+      {
+        "beer_id": 4346771,
+        "beer_name": "Hearts Point NEPA",
+        "beer_label": "https://assets.untappd.com/site/beer_logos/beer-4346771_fd629_sm.jpeg",
+        "beer_style": "Pale Ale - New England / Hazy",
+        "beer_abv": 5.4,
+        "beer_auth_rating": null,
+        "beer_label_hd": "https://assets.untappd.com/site/beer_logos_hd/beer-4346771_fd629_hd.jpeg",
+        "beer_ibu": 0,
+        "rating_score": 3.84664,
+        "rating_count": 669,
+        "brewery_name": "The Coastal Brewing Company",
+        "brewery_country": "Australia",
+        "beer_page_url": "https://untappd.com/b/the-coastal-brewing-company-hearts-point-nepa/4346771"
+      }
+    ],
+    "source": "heuristic",
+    "member_results": [
+      {
+        "username": "dapitz",
+        "display_name": "Darren Apitz",
+        "avatar_url": "https://untappd.s3.amazonaws.com/profile/dedcbb386e1153ea9c46341ee1a0aa32_thumb.jpg",
+        "checked": 0,
+        "total": 2,
+        "pct": 0.0,
+        "day_counts": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "rank": 1
+      },
+      {
+        "username": "docta",
+        "display_name": "Doc",
+        "avatar_url": "https://assets.untappd.com/profile/12ac9bed5bacc11729f5f1cc1e14025c_300x300.jpg",
+        "checked": 0,
+        "total": 2,
+        "pct": 0.0,
+        "day_counts": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "rank": 2
+      },
+      {
+        "username": "hiriser",
+        "display_name": "Willy",
+        "avatar_url": "https://untappd.s3.amazonaws.com/profile/69653f0b5f18fb5dc9818ab7fc7d62c3_thumb.JPG",
+        "checked": 0,
+        "total": 2,
+        "pct": 0.0,
+        "day_counts": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "rank": 3
+      },
+      {
+        "username": "jimmy-swings",
+        "display_name": "Jimmy Swings",
+        "avatar_url": "https://assets.untappd.com/profile/2aebee39cee3d45b495150c44eb6dd97_300x300.jpg",
+        "checked": 0,
+        "total": 2,
+        "pct": 0.0,
+        "day_counts": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "rank": 4
+      },
+      {
+        "username": "lightbeerking",
+        "display_name": "Chris S",
+        "avatar_url": "https://assets.untappd.com/profile/9f6572f935833e212595d33af5d8e0bc_300x300.jpg",
+        "checked": 0,
+        "total": 2,
+        "pct": 0.0,
+        "day_counts": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "rank": 5
+      },
+      {
+        "username": "mw1414",
+        "display_name": "Wardy",
+        "avatar_url": "https://assets.untappd.com/profile/2caea8705d6907872756375e01ff15bb_300x300.jpg",
+        "checked": 0,
+        "total": 2,
+        "pct": 0.0,
+        "day_counts": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "rank": 6
+      },
+      {
+        "username": "pivo_king",
+        "display_name": "Alen Pivo",
+        "avatar_url": "https://assets.untappd.com/profile/137e84f4ad15bde4679712262e367639_300x300.jpg",
+        "checked": 0,
+        "total": 2,
+        "pct": 0.0,
+        "day_counts": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "rank": 7
+      }
+    ]
   }
 ]
