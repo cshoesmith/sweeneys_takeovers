@@ -11112,16 +11112,47 @@
     "breweries": [
       "The Coastal Brewing Company"
     ],
-    "checkins": 4,
-    "unique_beers": 3,
-    "total_checkins_that_week": 4,
+    "checkins": 10,
+    "unique_beers": 6,
+    "total_checkins_that_week": 10,
     "share_pct": 100.0,
     "beers": [
+      "Booti KNEIPA",
+      "Dara Dank DIPA",
       "Devils Munich Helles Lager",
       "Hearts Point NEPA",
-      "Treachery XPA"
+      "Treachery XPA",
+      "Very 27"
     ],
     "beer_details": [
+      {
+        "beer_id": 3390071,
+        "beer_name": "Booti KNEIPA",
+        "beer_label": "https://assets.untappd.com/site/beer_logos/beer-3390071_1fa35_sm.jpeg",
+        "beer_style": "IPA - New England / Hazy",
+        "beer_abv": 5.8,
+        "beer_auth_rating": null,
+        "beer_label_hd": "https://assets.untappd.com/site/beer_logos_hd/beer-3390071_1fa35_hd.jpeg",
+        "beer_ibu": 0,
+        "beer_description": "Limited release NEIPA made with Kveik yeast (hence KNEIPA). It is brewed using the Bergen strain of Kveik (Norwegian Farmhouse Ale yeast), fermented hot to generate fruit esters and heavily dry hopped with Australian Galaxy, New Zealand Nelson Sauvin and New Zealand experimental hop HORT4337.",
+        "rating_score": 3.80554,
+        "rating_count": 695,
+        "brewery_name": "The Coastal Brewing Company"
+      },
+      {
+        "beer_id": 3996584,
+        "beer_name": "Dara Dank DIPA",
+        "beer_label": "https://assets.untappd.com/site/beer_logos/beer-3996584_5b53e_sm.jpeg",
+        "beer_style": "IPA - Imperial / Double",
+        "beer_abv": 7.7,
+        "beer_auth_rating": null,
+        "beer_label_hd": "https://assets.untappd.com/site/beer_logos_hd/beer-3996584_93a81_hd.jpeg",
+        "beer_ibu": 0,
+        "beer_description": "Resinous and piney and brewed with Pilsner, wheat and Carahell malts, this double IPA hits the mark for the lovers of dank hops – it is packed full of Centennial, Columbus, Mosaic and Simcoe. Named after the suburb on the Lakes Way north of Forster, this bold beer is definitely not one for the faint hearted.",
+        "rating_score": 3.89189,
+        "rating_count": 222,
+        "brewery_name": "The Coastal Brewing Company"
+      },
       {
         "beer_id": 7628180,
         "beer_name": "Devils Munich Helles Lager",
@@ -11164,6 +11195,20 @@
         "rating_score": 3.55631,
         "rating_count": 737,
         "brewery_name": "The Coastal Brewing Company"
+      },
+      {
+        "beer_id": 7711563,
+        "beer_name": "Very 27",
+        "beer_label": "https://assets.untappd.com/site/beer_logos/beer-7711563_c1ee4_sm.jpeg",
+        "beer_style": "IPA - New England / Hazy",
+        "beer_abv": 6.6,
+        "beer_auth_rating": null,
+        "beer_label_hd": "https://assets.untappd.com/site/beer_logos_hd/beer-7711563_c1ee4_hd.jpeg",
+        "beer_ibu": 0,
+        "beer_description": "The 11th in our ‘Very series’ – this time bringing an extremely fruity hop profile in Peacherine,  HBC1019 Cryo Citra and Cryo Simcoe, Tropical Fusion to our ‘Very’ oat cream malt bill to deliver a fruity and juicy NEIPA.  \r\n\r\nContains MILK (LACTOSE).\r\n",
+        "rating_score": 0,
+        "rating_count": 0,
+        "brewery_name": "The Coastal Brewing Company"
       }
     ],
     "source": "heuristic",
@@ -11173,7 +11218,7 @@
         "display_name": "Darren Apitz",
         "avatar_url": "https://untappd.s3.amazonaws.com/profile/dedcbb386e1153ea9c46341ee1a0aa32_thumb.jpg",
         "checked": 0,
-        "total": 3,
+        "total": 6,
         "pct": 0.0,
         "day_counts": [
           0,
@@ -11188,7 +11233,7 @@
         "display_name": "Doc",
         "avatar_url": "https://assets.untappd.com/profile/12ac9bed5bacc11729f5f1cc1e14025c_300x300.jpg",
         "checked": 0,
-        "total": 3,
+        "total": 6,
         "pct": 0.0,
         "day_counts": [
           0,
@@ -11203,7 +11248,7 @@
         "display_name": "Willy",
         "avatar_url": "https://untappd.s3.amazonaws.com/profile/69653f0b5f18fb5dc9818ab7fc7d62c3_thumb.JPG",
         "checked": 0,
-        "total": 3,
+        "total": 6,
         "pct": 0.0,
         "day_counts": [
           0,
@@ -11218,7 +11263,7 @@
         "display_name": "Jimmy Swings",
         "avatar_url": "https://assets.untappd.com/profile/2aebee39cee3d45b495150c44eb6dd97_300x300.jpg",
         "checked": 0,
-        "total": 3,
+        "total": 6,
         "pct": 0.0,
         "day_counts": [
           0,
@@ -11233,7 +11278,7 @@
         "display_name": "Chris S",
         "avatar_url": "https://assets.untappd.com/profile/9f6572f935833e212595d33af5d8e0bc_300x300.jpg",
         "checked": 0,
-        "total": 3,
+        "total": 6,
         "pct": 0.0,
         "day_counts": [
           0,
@@ -11248,7 +11293,7 @@
         "display_name": "Wardy",
         "avatar_url": "https://assets.untappd.com/profile/2caea8705d6907872756375e01ff15bb_300x300.jpg",
         "checked": 0,
-        "total": 3,
+        "total": 6,
         "pct": 0.0,
         "day_counts": [
           0,
@@ -11263,7 +11308,7 @@
         "display_name": "Alen Pivo",
         "avatar_url": "https://assets.untappd.com/profile/137e84f4ad15bde4679712262e367639_300x300.jpg",
         "checked": 0,
-        "total": 3,
+        "total": 6,
         "pct": 0.0,
         "day_counts": [
           0,

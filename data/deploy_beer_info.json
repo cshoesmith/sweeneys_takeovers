@@ -5551,6 +5551,32 @@
     "rating_count": 247,
     "brewery_name": "Bridge Road Brewers"
   },
+  "3390071": {
+    "beer_id": 3390071,
+    "beer_name": "Booti KNEIPA",
+    "beer_label": "https://assets.untappd.com/site/beer_logos/beer-3390071_1fa35_sm.jpeg",
+    "beer_label_hd": "https://assets.untappd.com/site/beer_logos_hd/beer-3390071_1fa35_hd.jpeg",
+    "beer_style": "IPA - New England / Hazy",
+    "beer_abv": 5.8,
+    "beer_ibu": 0,
+    "beer_description": "Limited release NEIPA made with Kveik yeast (hence KNEIPA). It is brewed using the Bergen strain of Kveik (Norwegian Farmhouse Ale yeast), fermented hot to generate fruit esters and heavily dry hopped with Australian Galaxy, New Zealand Nelson Sauvin and New Zealand experimental hop HORT4337.",
+    "rating_score": 3.80554,
+    "rating_count": 695,
+    "brewery_name": "The Coastal Brewing Company"
+  },
+  "3996584": {
+    "beer_id": 3996584,
+    "beer_name": "Dara Dank DIPA",
+    "beer_label": "https://assets.untappd.com/site/beer_logos/beer-3996584_5b53e_sm.jpeg",
+    "beer_label_hd": "https://assets.untappd.com/site/beer_logos_hd/beer-3996584_93a81_hd.jpeg",
+    "beer_style": "IPA - Imperial / Double",
+    "beer_abv": 7.7,
+    "beer_ibu": 0,
+    "beer_description": "Resinous and piney and brewed with Pilsner, wheat and Carahell malts, this double IPA hits the mark for the lovers of dank hops – it is packed full of Centennial, Columbus, Mosaic and Simcoe. Named after the suburb on the Lakes Way north of Forster, this bold beer is definitely not one for the faint hearted.",
+    "rating_score": 3.89189,
+    "rating_count": 222,
+    "brewery_name": "The Coastal Brewing Company"
+  },
   "7628180": {
     "beer_id": 7628180,
     "beer_name": "Devils Munich Helles Lager",
@@ -5589,6 +5615,19 @@
     "beer_description": "Treachery is a 4.5% eXtra Pale Ale that defies traditional beer styles. The X could stand for eXtra hops, eXtra fruity, eXtra pale or eXperimental (or all of the above!)\r\nThe addition of rolled oats along with a LOT of New Zealand hops make this hazy XPA a super smooth drink with a fantastic tropical fruit / passion fruit character.",
     "rating_score": 3.55631,
     "rating_count": 737,
+    "brewery_name": "The Coastal Brewing Company"
+  },
+  "7711563": {
+    "beer_id": 7711563,
+    "beer_name": "Very 27",
+    "beer_label": "https://assets.untappd.com/site/beer_logos/beer-7711563_c1ee4_sm.jpeg",
+    "beer_label_hd": "https://assets.untappd.com/site/beer_logos_hd/beer-7711563_c1ee4_hd.jpeg",
+    "beer_style": "IPA - New England / Hazy",
+    "beer_abv": 6.6,
+    "beer_ibu": 0,
+    "beer_description": "The 11th in our ‘Very series’ – this time bringing an extremely fruity hop profile in Peacherine,  HBC1019 Cryo Citra and Cryo Simcoe, Tropical Fusion to our ‘Very’ oat cream malt bill to deliver a fruity and juicy NEIPA.  \r\n\r\nContains MILK (LACTOSE).\r\n",
+    "rating_score": 0,
+    "rating_count": 0,
     "brewery_name": "The Coastal Brewing Company"
   }
 }
