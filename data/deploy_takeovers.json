@@ -11112,10 +11112,10 @@
     "breweries": [
       "The Coastal Brewing Company"
     ],
-    "checkins": 43,
-    "unique_beers": 12,
-    "total_checkins_that_week": 48,
-    "share_pct": 89.6,
+    "checkins": 44,
+    "unique_beers": 13,
+    "total_checkins_that_week": 49,
+    "share_pct": 89.8,
     "beers": [
       "Booti KNEIPA",
       "Cherry Tree Lane Cherry Sour",
@@ -11127,6 +11127,7 @@
       "Mungo Mango IPA",
       "Razorback Double Red IPA",
       "Redstone Dubbel",
+      "The Firs",
       "Treachery XPA",
       "Very 27"
     ],
@@ -11275,6 +11276,20 @@
         "brewery_name": "The Coastal Brewing Company"
       },
       {
+        "beer_id": 5574158,
+        "beer_name": "The Firs",
+        "beer_label": "https://assets.untappd.com/site/beer_logos/beer-5574158_e86ab_sm.jpeg",
+        "beer_style": "IPA - Imperial / Double",
+        "beer_abv": 8.5,
+        "beer_auth_rating": null,
+        "beer_label_hd": "https://assets.untappd.com/site/beer_logos_hd/beer-5574158_6cb45_hd.jpeg",
+        "beer_ibu": 100,
+        "beer_description": "Pouring a light golden colour this is a big yet balanced DIPA delivering loads of floral, citrus and pine. Hopped with colombus, amarillo, centennial and simcoe this beer takes its name from The Firs picnic area high in the Barrington Top and surrounded by old Douglas firs, a type of pine tree.",
+        "rating_score": 3.95921,
+        "rating_count": 228,
+        "brewery_name": "The Coastal Brewing Company"
+      },
+      {
         "beer_id": 2280298,
         "beer_name": "Treachery XPA",
         "beer_label": "https://assets.untappd.com/site/beer_logos/beer-2280298_2304e_sm.jpeg",
@@ -11310,8 +11325,8 @@
         "display_name": "Doc",
         "avatar_url": "https://assets.untappd.com/profile/12ac9bed5bacc11729f5f1cc1e14025c_300x300.jpg",
         "checked": 2,
-        "total": 12,
-        "pct": 16.7,
+        "total": 13,
+        "pct": 15.4,
         "day_counts": [
           0,
           2,
@@ -11325,7 +11340,7 @@
         "display_name": "Darren Apitz",
         "avatar_url": "https://untappd.s3.amazonaws.com/profile/dedcbb386e1153ea9c46341ee1a0aa32_thumb.jpg",
         "checked": 0,
-        "total": 12,
+        "total": 13,
         "pct": 0.0,
         "day_counts": [
           0,
@@ -11340,7 +11355,7 @@
         "display_name": "Willy",
         "avatar_url": "https://untappd.s3.amazonaws.com/profile/69653f0b5f18fb5dc9818ab7fc7d62c3_thumb.JPG",
         "checked": 0,
-        "total": 12,
+        "total": 13,
         "pct": 0.0,
         "day_counts": [
           0,
@@ -11355,7 +11370,7 @@
         "display_name": "Jimmy Swings",
         "avatar_url": "https://assets.untappd.com/profile/2aebee39cee3d45b495150c44eb6dd97_300x300.jpg",
         "checked": 0,
-        "total": 12,
+        "total": 13,
         "pct": 0.0,
         "day_counts": [
           0,
@@ -11370,7 +11385,7 @@
         "display_name": "Chris S",
         "avatar_url": "https://assets.untappd.com/profile/9f6572f935833e212595d33af5d8e0bc_300x300.jpg",
         "checked": 0,
-        "total": 12,
+        "total": 13,
         "pct": 0.0,
         "day_counts": [
           0,
@@ -11385,7 +11400,7 @@
         "display_name": "Wardy",
         "avatar_url": "https://assets.untappd.com/profile/2caea8705d6907872756375e01ff15bb_300x300.jpg",
         "checked": 0,
-        "total": 12,
+        "total": 13,
         "pct": 0.0,
         "day_counts": [
           0,
@@ -11400,7 +11415,7 @@
         "display_name": "Alen Pivo",
         "avatar_url": "https://assets.untappd.com/profile/137e84f4ad15bde4679712262e367639_300x300.jpg",
         "checked": 0,
-        "total": 12,
+        "total": 13,
         "pct": 0.0,
         "day_counts": [
           0,
