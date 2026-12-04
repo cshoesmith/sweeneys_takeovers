@@ -11112,10 +11112,10 @@
     "breweries": [
       "The Coastal Brewing Company"
     ],
-    "checkins": 21,
+    "checkins": 23,
     "unique_beers": 12,
-    "total_checkins_that_week": 21,
-    "share_pct": 100.0,
+    "total_checkins_that_week": 24,
+    "share_pct": 95.8,
     "beers": [
       "Booti KNEIPA",
       "Cherry Tree Lane Cherry Sour",
@@ -11306,24 +11306,24 @@
     "source": "heuristic",
     "member_results": [
       {
-        "username": "dapitz",
-        "display_name": "Darren Apitz",
-        "avatar_url": "https://untappd.s3.amazonaws.com/profile/dedcbb386e1153ea9c46341ee1a0aa32_thumb.jpg",
-        "checked": 0,
+        "username": "docta",
+        "display_name": "Doc",
+        "avatar_url": "https://assets.untappd.com/profile/12ac9bed5bacc11729f5f1cc1e14025c_300x300.jpg",
+        "checked": 1,
         "total": 12,
-        "pct": 0.0,
+        "pct": 8.3,
         "day_counts": [
           0,
-          0,
+          1,
           0,
           0
         ],
         "rank": 1
       },
       {
-        "username": "docta",
-        "display_name": "Doc",
-        "avatar_url": "https://assets.untappd.com/profile/12ac9bed5bacc11729f5f1cc1e14025c_300x300.jpg",
+        "username": "dapitz",
+        "display_name": "Darren Apitz",
+        "avatar_url": "https://untappd.s3.amazonaws.com/profile/dedcbb386e1153ea9c46341ee1a0aa32_thumb.jpg",
         "checked": 0,
         "total": 12,
         "pct": 0.0,
