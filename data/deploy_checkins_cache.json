@@ -2,6 +2,38 @@
   "venue_id": 107565,
   "checkins": [
     {
+      "checkin_id": 1619553524,
+      "created_at": "Sat, 05 Dec 2026 05:00:35 +0000",
+      "user": "BagOfGooner",
+      "checkin_comment": "Mango juice but tastes bitter enough to be beer",
+      "beer_name": "Mungo Mango IPA",
+      "beer_id": 3978746,
+      "beer_label": "https://assets.untappd.com/site/beer_logos/beer-3978746_213c0_sm.jpeg",
+      "beer_style": "IPA - Milkshake",
+      "beer_abv": 6.3,
+      "beer_auth_rating": null,
+      "beer_active": 1,
+      "brewery_name": "The Coastal Brewing Company",
+      "brewery_id": 315697,
+      "rating": 3.75
+    },
+    {
+      "checkin_id": 1619553072,
+      "created_at": "Sat, 05 Dec 2026 04:54:41 +0000",
+      "user": "tutahuk",
+      "checkin_comment": "",
+      "beer_name": "Booti KNEIPA",
+      "beer_id": 3390071,
+      "beer_label": "https://assets.untappd.com/site/beer_logos/beer-3390071_1fa35_sm.jpeg",
+      "beer_style": "IPA - New England / Hazy",
+      "beer_abv": 5.8,
+      "beer_auth_rating": null,
+      "beer_active": 1,
+      "brewery_name": "The Coastal Brewing Company",
+      "brewery_id": 315697,
+      "rating": 3.75
+    },
+    {
       "checkin_id": 1619544449,
       "created_at": "Sat, 05 Dec 2026 03:34:56 +0000",
       "user": "dapitz",
