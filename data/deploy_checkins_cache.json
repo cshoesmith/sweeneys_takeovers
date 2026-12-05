@@ -2,6 +2,22 @@
   "venue_id": 107565,
   "checkins": [
     {
+      "checkin_id": 1619544449,
+      "created_at": "Sat, 05 Dec 2026 03:34:56 +0000",
+      "user": "dapitz",
+      "checkin_comment": "",
+      "beer_name": "East33 Oyster Stout",
+      "beer_id": 6222961,
+      "beer_label": "https://assets.untappd.com/site/beer_logos/beer-6222961_a2a85_sm.jpeg",
+      "beer_style": "Stout - Oyster",
+      "beer_abv": 5.3,
+      "beer_auth_rating": null,
+      "beer_active": 1,
+      "brewery_name": "The Coastal Brewing Company",
+      "brewery_id": 315697,
+      "rating": 4
+    },
+    {
       "checkin_id": 1619539817,
       "created_at": "Sat, 05 Dec 2026 03:04:01 +0000",
       "user": "dapitz",
