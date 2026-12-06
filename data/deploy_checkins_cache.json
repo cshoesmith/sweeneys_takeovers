@@ -2,6 +2,22 @@
   "venue_id": 107565,
   "checkins": [
     {
+      "checkin_id": 1619959931,
+      "created_at": "Sun, 06 Dec 2026 07:10:55 +0000",
+      "user": "Chucky_Falcon",
+      "checkin_comment": "Ripping Gang! The Coastal Brewing Co! Bird lovers from another nest! 😁 \n\nGreat work. So funny, walked in, went to the bathroom first, saw the tap takeover sign, and the first thing I thought of Gloucester Gold! This pub is know for elevation. Achieved!",
+      "beer_name": "Dara Dank DIPA",
+      "beer_id": 3996584,
+      "beer_label": "https://assets.untappd.com/site/beer_logos/beer-3996584_5b53e_sm.jpeg",
+      "beer_style": "IPA - Imperial / Double",
+      "beer_abv": 7.7,
+      "beer_auth_rating": null,
+      "beer_active": 1,
+      "brewery_name": "The Coastal Brewing Company",
+      "brewery_id": 315697,
+      "rating": 4.5
+    },
+    {
       "checkin_id": 1619949689,
       "created_at": "Sun, 06 Dec 2026 04:21:02 +0000",
       "user": "Binnifer",
