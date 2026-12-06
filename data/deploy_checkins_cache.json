@@ -2,6 +2,22 @@
   "venue_id": 107565,
   "checkins": [
     {
+      "checkin_id": 1619961212,
+      "created_at": "Sun, 06 Dec 2026 07:40:55 +0000",
+      "user": "Chucky_Falcon",
+      "checkin_comment": "Love a bridge road. Pretty much live\non bridge road.",
+      "beer_name": "Bling Bling Imperial IPA",
+      "beer_id": 3362162,
+      "beer_label": "https://assets.untappd.com/site/beer_logos/beer-3362162_b3a41_sm.jpeg",
+      "beer_style": "IPA - Imperial / Double",
+      "beer_abv": 8.5,
+      "beer_auth_rating": null,
+      "beer_active": 1,
+      "brewery_name": "Bridge Road Brewers",
+      "brewery_id": 3174,
+      "rating": 4.5
+    },
+    {
       "checkin_id": 1619959931,
       "created_at": "Sun, 06 Dec 2026 07:10:55 +0000",
       "user": "Chucky_Falcon",
