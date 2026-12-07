@@ -2,6 +2,22 @@
   "venue_id": 107565,
   "checkins": [
     {
+      "checkin_id": 1620163117,
+      "created_at": "Mon, 07 Dec 2026 01:18:27 +0000",
+      "user": "ale_n",
+      "checkin_comment": "",
+      "beer_name": "Pash Hour Hazy IPA",
+      "beer_id": 7696516,
+      "beer_label": "https://assets.untappd.com/site/beer_logos/beer-7696516_e4253_sm.jpeg",
+      "beer_style": "IPA - New England / Hazy",
+      "beer_abv": 6.2,
+      "beer_auth_rating": null,
+      "beer_active": 1,
+      "brewery_name": "Hop Nation Brewing Co",
+      "brewery_id": 205876,
+      "rating": 4
+    },
+    {
       "checkin_id": 1619966541,
       "created_at": "Sun, 06 Dec 2026 09:49:01 +0000",
       "user": "craigmoro",
