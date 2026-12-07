@@ -2,6 +2,22 @@
   "venue_id": 107565,
   "checkins": [
     {
+      "checkin_id": 1620186863,
+      "created_at": "Mon, 07 Dec 2026 10:57:08 +0000",
+      "user": "-julia-",
+      "checkin_comment": "",
+      "beer_name": "Cerveza",
+      "beer_id": 5350422,
+      "beer_label": "https://assets.untappd.com/site/beer_logos/beer-5350422_7ba89_sm.jpeg",
+      "beer_style": "Lager - Mexican",
+      "beer_abv": 4.5,
+      "beer_auth_rating": null,
+      "beer_active": 1,
+      "brewery_name": "Boxer Brewing Co.",
+      "brewery_id": 541128,
+      "rating": 3.75
+    },
+    {
       "checkin_id": 1620168874,
       "created_at": "Mon, 07 Dec 2026 02:11:50 +0000",
       "user": "Boyjuli21",
