@@ -2,6 +2,22 @@
   "venue_id": 107565,
   "checkins": [
     {
+      "checkin_id": 1620290162,
+      "created_at": "Tue, 08 Dec 2026 04:07:51 +0000",
+      "user": "JimBrewJim",
+      "checkin_comment": "Hazy golden yellow with a thin head. Stone fruit on the nose. Medium body with a dry finish. Thirst quenching!",
+      "beer_name": "Booti KNEIPA",
+      "beer_id": 3390071,
+      "beer_label": "https://assets.untappd.com/site/beer_logos/beer-3390071_1fa35_sm.jpeg",
+      "beer_style": "IPA - New England / Hazy",
+      "beer_abv": 5.8,
+      "beer_auth_rating": null,
+      "beer_active": 1,
+      "brewery_name": "The Coastal Brewing Company",
+      "brewery_id": 315697,
+      "rating": 3.75
+    },
+    {
       "checkin_id": 1620186863,
       "created_at": "Mon, 07 Dec 2026 10:57:08 +0000",
       "user": "-julia-",
