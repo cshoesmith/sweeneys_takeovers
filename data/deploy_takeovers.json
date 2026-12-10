@@ -11433,10 +11433,10 @@
     "breweries": [
       "Three Tails Brewery"
     ],
-    "checkins": 31,
+    "checkins": 32,
     "unique_beers": 12,
-    "total_checkins_that_week": 42,
-    "share_pct": 73.8,
+    "total_checkins_that_week": 43,
+    "share_pct": 74.4,
     "beers": [
       "Bigger Badder Wolf - Double Modern WCIPA",
       "Birra Non-filtrata (Italian Unfiltered Lager)",
@@ -11582,10 +11582,16 @@
       {
         "beer_id": 7691802,
         "beer_name": "The Croissant Is Mine!",
-        "beer_label": "https://assets.untappd.com/site/assets/images/temp/badge-beer-default.png",
+        "beer_label": "https://assets.untappd.com/site/brewery_logos/brewery-491570_da953.jpeg",
         "beer_style": "Lager - Vienna",
         "beer_abv": 4.4,
-        "beer_auth_rating": null
+        "beer_auth_rating": null,
+        "beer_label_hd": "https://assets.untappd.com/site/assets/images/temp/badge-beer-default.png",
+        "beer_ibu": 0,
+        "beer_description": "A seriously balanced amber lager, toasted malts, crisp carbonation and clean dry finish with a deliciously full flavour.",
+        "rating_score": 0,
+        "rating_count": 1,
+        "brewery_name": "Three Tails Brewery"
       },
       {
         "beer_id": 6744984,
