@@ -11433,15 +11433,16 @@
     "breweries": [
       "Three Tails Brewery"
     ],
-    "checkins": 9,
-    "unique_beers": 4,
-    "total_checkins_that_week": 20,
-    "share_pct": 45.0,
+    "checkins": 10,
+    "unique_beers": 5,
+    "total_checkins_that_week": 21,
+    "share_pct": 47.6,
     "beers": [
       "Bigger Badder Wolf - Double Modern WCIPA",
       "Mavericks West Coast Pilsner",
       "Special Hoperations Tactical Ipa",
-      "The Bach"
+      "The Bach",
+      "The Decadent Imperial Pastry Stout"
     ],
     "beer_details": [
       {
@@ -11500,6 +11501,20 @@
         "rating_score": 3.75,
         "rating_count": 12,
         "brewery_name": "Three Tails Brewery"
+      },
+      {
+        "beer_id": 6744984,
+        "beer_name": "The Decadent Imperial Pastry Stout",
+        "beer_label": "https://assets.untappd.com/site/beer_logos/beer-6744984_c0b72_sm.jpeg",
+        "beer_style": "Stout - Imperial / Double Pastry",
+        "beer_abv": 9.9,
+        "beer_auth_rating": null,
+        "beer_label_hd": "https://assets.untappd.com/site/beer_logos_hd/beer-6744984_c0b72_hd.jpeg",
+        "beer_ibu": 0,
+        "beer_description": "Choc Caramel Biscoff Imperial Pastry Stout The name says it all.Our big rich 9.9% delivers layers of dark chocolate, followed by waves of spiced biscuit and luxurious caramel.",
+        "rating_score": 4.17059,
+        "rating_count": 34,
+        "brewery_name": "Three Tails Brewery"
       }
     ],
     "source": "heuristic",
@@ -11509,7 +11524,7 @@
         "display_name": "Darren Apitz",
         "avatar_url": "https://untappd.s3.amazonaws.com/profile/dedcbb386e1153ea9c46341ee1a0aa32_thumb.jpg",
         "checked": 0,
-        "total": 4,
+        "total": 5,
         "pct": 0.0,
         "day_counts": [
           0,
@@ -11524,7 +11539,7 @@
         "display_name": "Doc",
         "avatar_url": "https://assets.untappd.com/profile/12ac9bed5bacc11729f5f1cc1e14025c_300x300.jpg",
         "checked": 0,
-        "total": 4,
+        "total": 5,
         "pct": 0.0,
         "day_counts": [
           0,
@@ -11539,7 +11554,7 @@
         "display_name": "Willy",
         "avatar_url": "https://untappd.s3.amazonaws.com/profile/69653f0b5f18fb5dc9818ab7fc7d62c3_thumb.JPG",
         "checked": 0,
-        "total": 4,
+        "total": 5,
         "pct": 0.0,
         "day_counts": [
           0,
@@ -11554,7 +11569,7 @@
         "display_name": "Jimmy Swings",
         "avatar_url": "https://assets.untappd.com/profile/2aebee39cee3d45b495150c44eb6dd97_300x300.jpg",
         "checked": 0,
-        "total": 4,
+        "total": 5,
         "pct": 0.0,
         "day_counts": [
           0,
@@ -11569,7 +11584,7 @@
         "display_name": "Chris S",
         "avatar_url": "https://assets.untappd.com/profile/9f6572f935833e212595d33af5d8e0bc_300x300.jpg",
         "checked": 0,
-        "total": 4,
+        "total": 5,
         "pct": 0.0,
         "day_counts": [
           0,
@@ -11584,7 +11599,7 @@
         "display_name": "Wardy",
         "avatar_url": "https://assets.untappd.com/profile/2caea8705d6907872756375e01ff15bb_300x300.jpg",
         "checked": 0,
-        "total": 4,
+        "total": 5,
         "pct": 0.0,
         "day_counts": [
           0,
@@ -11599,7 +11614,7 @@
         "display_name": "Alen Pivo",
         "avatar_url": "https://assets.untappd.com/profile/137e84f4ad15bde4679712262e367639_300x300.jpg",
         "checked": 0,
-        "total": 4,
+        "total": 5,
         "pct": 0.0,
         "day_counts": [
           0,
