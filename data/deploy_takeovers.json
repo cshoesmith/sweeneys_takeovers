@@ -11433,17 +11433,22 @@
     "breweries": [
       "Three Tails Brewery"
     ],
-    "checkins": 13,
-    "unique_beers": 7,
-    "total_checkins_that_week": 24,
-    "share_pct": 54.2,
+    "checkins": 31,
+    "unique_beers": 12,
+    "total_checkins_that_week": 42,
+    "share_pct": 73.8,
     "beers": [
       "Bigger Badder Wolf - Double Modern WCIPA",
       "Birra Non-filtrata (Italian Unfiltered Lager)",
+      "Joshua Tree Hazy IPA",
       "Mavericks West Coast Pilsner",
+      "S*M*A*S*H Special Hops Citra",
+      "SMASH Hazy Pale Ale",
       "Samurai",
+      "Special Hoperations Tactical IPA",
       "Special Hoperations Tactical Ipa",
       "The Bach",
+      "The Croissant Is Mine!",
       "The Decadent Imperial Pastry Stout"
     ],
     "beer_details": [
@@ -11476,6 +11481,20 @@
         "brewery_name": "Three Tails Brewery"
       },
       {
+        "beer_id": 6851774,
+        "beer_name": "Joshua Tree Hazy IPA",
+        "beer_label": "https://assets.untappd.com/site/brewery_logos/brewery-491570_da953.jpeg",
+        "beer_style": "IPA - Other",
+        "beer_abv": 6.6,
+        "beer_auth_rating": null,
+        "beer_label_hd": "https://assets.untappd.com/site/assets/images/temp/badge-beer-default.png",
+        "beer_ibu": 0,
+        "beer_description": "The twin release to “Mavericks” West Coast PIls. Hoppy proportions, laid on a thick pillowy foundation of flaked oats and wheat, hopped with Nectaron, Citiva and Victoria, delivering a wave of passionfruit, peach and sharp pineapple bite. Plus a brand new hop - Allora - dripping with tropical juice flavours.",
+        "rating_score": 3.75,
+        "rating_count": 12,
+        "brewery_name": "Three Tails Brewery"
+      },
+      {
         "beer_id": 6851775,
         "beer_name": "Mavericks West Coast Pilsner",
         "beer_label": "https://assets.untappd.com/site/brewery_logos/brewery-491570_da953.jpeg",
@@ -11487,6 +11506,34 @@
         "beer_description": "A twin release to our Hazy IPA - Joshua Tree. Inspired by the famous Californian surf break “Mavericks” - a collision of crisp lager & big west coast hoppy IPA. Brewed with Voyager organic malts and hopped with the heavy hitters of Galaxy, Vic Secret and Mosaic. Expect a big punchy pine, passionfruit and pineapple palate dry and bitter finish. ",
         "rating_score": 0,
         "rating_count": 9,
+        "brewery_name": "Three Tails Brewery"
+      },
+      {
+        "beer_id": 6522761,
+        "beer_name": "S*M*A*S*H Special Hops Citra",
+        "beer_label": "https://assets.untappd.com/site/brewery_logos/brewery-491570_da953.jpeg",
+        "beer_style": "Pale Ale - New England / Hazy",
+        "beer_abv": 4.6,
+        "beer_auth_rating": null,
+        "beer_label_hd": "https://assets.untappd.com/site/assets/images/temp/badge-beer-default.png",
+        "beer_ibu": 0,
+        "beer_description": "Brewed for Tait, a legend in the craft beer industry! The Smash series focuses on showcasing a single hop in all its glory, combined with the best specialty malts we can find. For this juicy hazy, we've selected the super star hop Citra.",
+        "rating_score": 3.73485,
+        "rating_count": 33,
+        "brewery_name": "Three Tails Brewery"
+      },
+      {
+        "beer_id": 7711943,
+        "beer_name": "SMASH Hazy Pale Ale",
+        "beer_label": "https://assets.untappd.com/site/brewery_logos/brewery-491570_da953.jpeg",
+        "beer_style": "Pale Ale - New England / Hazy",
+        "beer_abv": 5.4,
+        "beer_auth_rating": null,
+        "beer_label_hd": "https://assets.untappd.com/site/assets/images/temp/badge-beer-default.png",
+        "beer_ibu": 0,
+        "beer_description": "It's a beer",
+        "rating_score": 0,
+        "rating_count": 2,
         "brewery_name": "Three Tails Brewery"
       },
       {
@@ -11533,6 +11580,14 @@
         "brewery_name": "Three Tails Brewery"
       },
       {
+        "beer_id": 7691802,
+        "beer_name": "The Croissant Is Mine!",
+        "beer_label": "https://assets.untappd.com/site/assets/images/temp/badge-beer-default.png",
+        "beer_style": "Lager - Vienna",
+        "beer_abv": 4.4,
+        "beer_auth_rating": null
+      },
+      {
         "beer_id": 6744984,
         "beer_name": "The Decadent Imperial Pastry Stout",
         "beer_label": "https://assets.untappd.com/site/beer_logos/beer-6744984_c0b72_sm.jpeg",
@@ -11554,7 +11609,7 @@
         "display_name": "Darren Apitz",
         "avatar_url": "https://untappd.s3.amazonaws.com/profile/dedcbb386e1153ea9c46341ee1a0aa32_thumb.jpg",
         "checked": 0,
-        "total": 7,
+        "total": 11,
         "pct": 0.0,
         "day_counts": [
           0,
@@ -11569,7 +11624,7 @@
         "display_name": "Doc",
         "avatar_url": "https://assets.untappd.com/profile/12ac9bed5bacc11729f5f1cc1e14025c_300x300.jpg",
         "checked": 0,
-        "total": 7,
+        "total": 11,
         "pct": 0.0,
         "day_counts": [
           0,
@@ -11584,7 +11639,7 @@
         "display_name": "Willy",
         "avatar_url": "https://untappd.s3.amazonaws.com/profile/69653f0b5f18fb5dc9818ab7fc7d62c3_thumb.JPG",
         "checked": 0,
-        "total": 7,
+        "total": 11,
         "pct": 0.0,
         "day_counts": [
           0,
@@ -11599,7 +11654,7 @@
         "display_name": "Jimmy Swings",
         "avatar_url": "https://assets.untappd.com/profile/2aebee39cee3d45b495150c44eb6dd97_300x300.jpg",
         "checked": 0,
-        "total": 7,
+        "total": 11,
         "pct": 0.0,
         "day_counts": [
           0,
@@ -11614,7 +11669,7 @@
         "display_name": "Chris S",
         "avatar_url": "https://assets.untappd.com/profile/9f6572f935833e212595d33af5d8e0bc_300x300.jpg",
         "checked": 0,
-        "total": 7,
+        "total": 11,
         "pct": 0.0,
         "day_counts": [
           0,
@@ -11629,7 +11684,7 @@
         "display_name": "Wardy",
         "avatar_url": "https://assets.untappd.com/profile/2caea8705d6907872756375e01ff15bb_300x300.jpg",
         "checked": 0,
-        "total": 7,
+        "total": 11,
         "pct": 0.0,
         "day_counts": [
           0,
@@ -11644,7 +11699,7 @@
         "display_name": "Alen Pivo",
         "avatar_url": "https://assets.untappd.com/profile/137e84f4ad15bde4679712262e367639_300x300.jpg",
         "checked": 0,
-        "total": 7,
+        "total": 11,
         "pct": 0.0,
         "day_counts": [
           0,
