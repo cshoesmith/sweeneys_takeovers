@@ -5736,6 +5736,19 @@
     "rating_count": 39,
     "brewery_name": "Three Tails Brewery"
   },
+  "6179553": {
+    "beer_id": 6179553,
+    "beer_name": "Birra Non-filtrata (Italian Unfiltered Lager)",
+    "beer_label": "https://assets.untappd.com/site/beer_logos/beer-6179553_fef08_sm.jpeg",
+    "beer_label_hd": "https://assets.untappd.com/site/beer_logos_hd/beer-6179553_fef08_hd.jpeg",
+    "beer_style": "Lager - Other",
+    "beer_abv": 4.9,
+    "beer_ibu": 0,
+    "beer_description": "A classic Italian-style unfiltered lager with heirloom Italian Adriatic Coastal barley. Refreshing with notes of honey and bread crust with a nice length on the palate. Rounded out with delicate notes of strawberry, lemon and juniper from the unique new-school noble Saphir hop. \r\n\r\nMalt - Eraclea Pilsner, Chit, Toffee\r\nHops - Saphir\r\nYeast - German Lager\r\n\r\nItalian Pilsner is like a German Pilsner only dry hopped! Or like a Czech Pilsner with a touch less hop and malt character. ",
+    "rating_score": 3.54333,
+    "rating_count": 60,
+    "brewery_name": "Three Tails Brewery"
+  },
   "6851775": {
     "beer_id": 6851775,
     "beer_name": "Mavericks West Coast Pilsner",
@@ -5747,6 +5760,19 @@
     "beer_description": "A twin release to our Hazy IPA - Joshua Tree. Inspired by the famous Californian surf break “Mavericks” - a collision of crisp lager & big west coast hoppy IPA. Brewed with Voyager organic malts and hopped with the heavy hitters of Galaxy, Vic Secret and Mosaic. Expect a big punchy pine, passionfruit and pineapple palate dry and bitter finish. ",
     "rating_score": 0,
     "rating_count": 9,
+    "brewery_name": "Three Tails Brewery"
+  },
+  "6489285": {
+    "beer_id": 6489285,
+    "beer_name": "Samurai",
+    "beer_label": "https://assets.untappd.com/site/brewery_logos/brewery-491570_da953.jpeg",
+    "beer_label_hd": "https://assets.untappd.com/site/assets/images/temp/badge-beer-default.png",
+    "beer_style": "Lager - Japanese Rice",
+    "beer_abv": 4.9,
+    "beer_ibu": 0,
+    "beer_description": "Let’s be honest, the Japanese know how to make exceptional crisp and clean rice lagers. Fit for any matsuri or nomikai, please enjoy in celebration and community. KANPAI! ",
+    "rating_score": 3.475,
+    "rating_count": 16,
     "brewery_name": "Three Tails Brewery"
   },
   "7723524": {

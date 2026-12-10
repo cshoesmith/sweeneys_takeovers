@@ -11433,13 +11433,15 @@
     "breweries": [
       "Three Tails Brewery"
     ],
-    "checkins": 10,
-    "unique_beers": 5,
-    "total_checkins_that_week": 21,
-    "share_pct": 47.6,
+    "checkins": 13,
+    "unique_beers": 7,
+    "total_checkins_that_week": 24,
+    "share_pct": 54.2,
     "beers": [
       "Bigger Badder Wolf - Double Modern WCIPA",
+      "Birra Non-filtrata (Italian Unfiltered Lager)",
       "Mavericks West Coast Pilsner",
+      "Samurai",
       "Special Hoperations Tactical Ipa",
       "The Bach",
       "The Decadent Imperial Pastry Stout"
@@ -11460,6 +11462,20 @@
         "brewery_name": "Three Tails Brewery"
       },
       {
+        "beer_id": 6179553,
+        "beer_name": "Birra Non-filtrata (Italian Unfiltered Lager)",
+        "beer_label": "https://assets.untappd.com/site/beer_logos/beer-6179553_fef08_sm.jpeg",
+        "beer_style": "Lager - Other",
+        "beer_abv": 4.9,
+        "beer_auth_rating": null,
+        "beer_label_hd": "https://assets.untappd.com/site/beer_logos_hd/beer-6179553_fef08_hd.jpeg",
+        "beer_ibu": 0,
+        "beer_description": "A classic Italian-style unfiltered lager with heirloom Italian Adriatic Coastal barley. Refreshing with notes of honey and bread crust with a nice length on the palate. Rounded out with delicate notes of strawberry, lemon and juniper from the unique new-school noble Saphir hop. \r\n\r\nMalt - Eraclea Pilsner, Chit, Toffee\r\nHops - Saphir\r\nYeast - German Lager\r\n\r\nItalian Pilsner is like a German Pilsner only dry hopped! Or like a Czech Pilsner with a touch less hop and malt character. ",
+        "rating_score": 3.54333,
+        "rating_count": 60,
+        "brewery_name": "Three Tails Brewery"
+      },
+      {
         "beer_id": 6851775,
         "beer_name": "Mavericks West Coast Pilsner",
         "beer_label": "https://assets.untappd.com/site/brewery_logos/brewery-491570_da953.jpeg",
@@ -11471,6 +11487,20 @@
         "beer_description": "A twin release to our Hazy IPA - Joshua Tree. Inspired by the famous Californian surf break “Mavericks” - a collision of crisp lager & big west coast hoppy IPA. Brewed with Voyager organic malts and hopped with the heavy hitters of Galaxy, Vic Secret and Mosaic. Expect a big punchy pine, passionfruit and pineapple palate dry and bitter finish. ",
         "rating_score": 0,
         "rating_count": 9,
+        "brewery_name": "Three Tails Brewery"
+      },
+      {
+        "beer_id": 6489285,
+        "beer_name": "Samurai",
+        "beer_label": "https://assets.untappd.com/site/brewery_logos/brewery-491570_da953.jpeg",
+        "beer_style": "Lager - Japanese Rice",
+        "beer_abv": 4.9,
+        "beer_auth_rating": null,
+        "beer_label_hd": "https://assets.untappd.com/site/assets/images/temp/badge-beer-default.png",
+        "beer_ibu": 0,
+        "beer_description": "Let’s be honest, the Japanese know how to make exceptional crisp and clean rice lagers. Fit for any matsuri or nomikai, please enjoy in celebration and community. KANPAI! ",
+        "rating_score": 3.475,
+        "rating_count": 16,
         "brewery_name": "Three Tails Brewery"
       },
       {
@@ -11524,7 +11554,7 @@
         "display_name": "Darren Apitz",
         "avatar_url": "https://untappd.s3.amazonaws.com/profile/dedcbb386e1153ea9c46341ee1a0aa32_thumb.jpg",
         "checked": 0,
-        "total": 5,
+        "total": 7,
         "pct": 0.0,
         "day_counts": [
           0,
@@ -11539,7 +11569,7 @@
         "display_name": "Doc",
         "avatar_url": "https://assets.untappd.com/profile/12ac9bed5bacc11729f5f1cc1e14025c_300x300.jpg",
         "checked": 0,
-        "total": 5,
+        "total": 7,
         "pct": 0.0,
         "day_counts": [
           0,
@@ -11554,7 +11584,7 @@
         "display_name": "Willy",
         "avatar_url": "https://untappd.s3.amazonaws.com/profile/69653f0b5f18fb5dc9818ab7fc7d62c3_thumb.JPG",
         "checked": 0,
-        "total": 5,
+        "total": 7,
         "pct": 0.0,
         "day_counts": [
           0,
@@ -11569,7 +11599,7 @@
         "display_name": "Jimmy Swings",
         "avatar_url": "https://assets.untappd.com/profile/2aebee39cee3d45b495150c44eb6dd97_300x300.jpg",
         "checked": 0,
-        "total": 5,
+        "total": 7,
         "pct": 0.0,
         "day_counts": [
           0,
@@ -11584,7 +11614,7 @@
         "display_name": "Chris S",
         "avatar_url": "https://assets.untappd.com/profile/9f6572f935833e212595d33af5d8e0bc_300x300.jpg",
         "checked": 0,
-        "total": 5,
+        "total": 7,
         "pct": 0.0,
         "day_counts": [
           0,
@@ -11599,7 +11629,7 @@
         "display_name": "Wardy",
         "avatar_url": "https://assets.untappd.com/profile/2caea8705d6907872756375e01ff15bb_300x300.jpg",
         "checked": 0,
-        "total": 5,
+        "total": 7,
         "pct": 0.0,
         "day_counts": [
           0,
@@ -11614,7 +11644,7 @@
         "display_name": "Alen Pivo",
         "avatar_url": "https://assets.untappd.com/profile/137e84f4ad15bde4679712262e367639_300x300.jpg",
         "checked": 0,
-        "total": 5,
+        "total": 7,
         "pct": 0.0,
         "day_counts": [
           0,
