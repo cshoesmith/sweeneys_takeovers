@@ -11433,10 +11433,10 @@
     "breweries": [
       "Three Tails Brewery"
     ],
-    "checkins": 8,
+    "checkins": 9,
     "unique_beers": 4,
-    "total_checkins_that_week": 16,
-    "share_pct": 50.0,
+    "total_checkins_that_week": 20,
+    "share_pct": 45.0,
     "beers": [
       "Bigger Badder Wolf - Double Modern WCIPA",
       "Mavericks West Coast Pilsner",
@@ -11490,10 +11490,16 @@
       {
         "beer_id": 6802326,
         "beer_name": "The Bach",
-        "beer_label": "https://assets.untappd.com/site/assets/images/temp/badge-beer-default.png",
+        "beer_label": "https://assets.untappd.com/site/brewery_logos/brewery-491570_da953.jpeg",
         "beer_style": "IPA - New Zealand",
         "beer_abv": 6.4,
-        "beer_auth_rating": null
+        "beer_auth_rating": null,
+        "beer_label_hd": "https://assets.untappd.com/site/assets/images/temp/badge-beer-default.png",
+        "beer_ibu": 0,
+        "beer_description": "Showcasing NZ hops, with flavours of limes, passionfruit, zippy grapes, along with bursting tropical and citrus notes from the delectable NZ hop combo. Vanilla and honey come through from Voyager's unique malts. Chur bro to a unique, delicious IPA. \r\nBach - Kiwi for beach house/cabin.",
+        "rating_score": 3.75,
+        "rating_count": 12,
+        "brewery_name": "Three Tails Brewery"
       }
     ],
     "source": "heuristic",
