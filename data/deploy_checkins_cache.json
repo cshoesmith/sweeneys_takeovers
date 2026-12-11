@@ -2,6 +2,38 @@
   "venue_id": 107565,
   "checkins": [
     {
+      "checkin_id": 1620734349,
+      "created_at": "Fri, 11 Dec 2026 05:31:33 +0000",
+      "user": "Brendan_A",
+      "checkin_comment": "editme",
+      "beer_name": "The Bach",
+      "beer_id": 6802326,
+      "beer_label": "https://assets.untappd.com/site/assets/images/temp/badge-beer-default.png",
+      "beer_style": "IPA - New Zealand",
+      "beer_abv": 6.4,
+      "beer_auth_rating": null,
+      "beer_active": 1,
+      "brewery_name": "Three Tails Brewery",
+      "brewery_id": 491570,
+      "rating": 0
+    },
+    {
+      "checkin_id": 1620734347,
+      "created_at": "Fri, 11 Dec 2026 05:31:29 +0000",
+      "user": "Brendan_A",
+      "checkin_comment": "editme",
+      "beer_name": "The Croissant Is Mine!",
+      "beer_id": 7691802,
+      "beer_label": "https://assets.untappd.com/site/assets/images/temp/badge-beer-default.png",
+      "beer_style": "Lager - Vienna",
+      "beer_abv": 4.4,
+      "beer_auth_rating": null,
+      "beer_active": 1,
+      "brewery_name": "Three Tails Brewery",
+      "brewery_id": 491570,
+      "rating": 0
+    },
+    {
       "checkin_id": 1620733472,
       "created_at": "Fri, 11 Dec 2026 05:10:01 +0000",
       "user": "Muza2",
