@@ -5788,6 +5788,20 @@
     "rating_count": 33,
     "brewery_name": "Three Tails Brewery"
   },
+  "7725325": {
+    "beer_id": 7725325,
+    "beer_name": "S*M*A*S*H the Full Nelson",
+    "beer_label": "https://assets.untappd.com/site/beer_logos/beer-6515633_e349a_sm.jpeg",
+    "beer_label_hd": "https://assets.untappd.com/site/assets/images/temp/badge-beer-default.png",
+    "beer_style": "Pale Ale - New England / Hazy",
+    "beer_abv": 5.2,
+    "beer_ibu": 0,
+    "rating_score": 0,
+    "rating_count": 0,
+    "brewery_name": "Three Tails Brewery",
+    "brewery_country": "Australia",
+    "beer_page_url": "https://untappd.com/b/three-tails-brewery-s-m-a-s-h-the-full-nelson/7725325"
+  },
   "7711943": {
     "beer_id": 7711943,
     "beer_name": "SMASH Hazy Pale Ale",

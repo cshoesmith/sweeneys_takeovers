@@ -11433,16 +11433,17 @@
     "breweries": [
       "Three Tails Brewery"
     ],
-    "checkins": 59,
-    "unique_beers": 12,
-    "total_checkins_that_week": 73,
-    "share_pct": 80.8,
+    "checkins": 64,
+    "unique_beers": 13,
+    "total_checkins_that_week": 78,
+    "share_pct": 82.1,
     "beers": [
       "Bigger Badder Wolf - Double Modern WCIPA",
       "Birra Non-filtrata (Italian Unfiltered Lager)",
       "Joshua Tree Hazy IPA",
       "Mavericks West Coast Pilsner",
       "S*M*A*S*H Special Hops Citra",
+      "S*M*A*S*H the Full Nelson",
       "SMASH Hazy Pale Ale",
       "Samurai",
       "Special Hoperations Tactical IPA",
@@ -11521,6 +11522,21 @@
         "rating_score": 3.73485,
         "rating_count": 33,
         "brewery_name": "Three Tails Brewery"
+      },
+      {
+        "beer_id": 7725325,
+        "beer_name": "S*M*A*S*H the Full Nelson",
+        "beer_label": "https://assets.untappd.com/site/beer_logos/beer-6515633_e349a_sm.jpeg",
+        "beer_style": "Pale Ale - New England / Hazy",
+        "beer_abv": 5.2,
+        "beer_auth_rating": null,
+        "beer_label_hd": "https://assets.untappd.com/site/assets/images/temp/badge-beer-default.png",
+        "beer_ibu": 0,
+        "rating_score": 0,
+        "rating_count": 0,
+        "brewery_name": "Three Tails Brewery",
+        "brewery_country": "Australia",
+        "beer_page_url": "https://untappd.com/b/three-tails-brewery-s-m-a-s-h-the-full-nelson/7725325"
       },
       {
         "beer_id": 7711943,
@@ -11614,12 +11630,12 @@
         "username": "mw1414",
         "display_name": "Wardy",
         "avatar_url": "https://assets.untappd.com/profile/2caea8705d6907872756375e01ff15bb_300x300.jpg",
-        "checked": 4,
-        "total": 11,
-        "pct": 36.4,
+        "checked": 6,
+        "total": 12,
+        "pct": 50.0,
         "day_counts": [
           0,
-          4,
+          6,
           0,
           0
         ],
@@ -11630,8 +11646,8 @@
         "display_name": "Doc",
         "avatar_url": "https://assets.untappd.com/profile/12ac9bed5bacc11729f5f1cc1e14025c_300x300.jpg",
         "checked": 2,
-        "total": 11,
-        "pct": 18.2,
+        "total": 12,
+        "pct": 16.7,
         "day_counts": [
           0,
           2,
@@ -11645,7 +11661,7 @@
         "display_name": "Darren Apitz",
         "avatar_url": "https://untappd.s3.amazonaws.com/profile/dedcbb386e1153ea9c46341ee1a0aa32_thumb.jpg",
         "checked": 0,
-        "total": 11,
+        "total": 12,
         "pct": 0.0,
         "day_counts": [
           0,
@@ -11660,7 +11676,7 @@
         "display_name": "Willy",
         "avatar_url": "https://untappd.s3.amazonaws.com/profile/69653f0b5f18fb5dc9818ab7fc7d62c3_thumb.JPG",
         "checked": 0,
-        "total": 11,
+        "total": 12,
         "pct": 0.0,
         "day_counts": [
           0,
@@ -11675,7 +11691,7 @@
         "display_name": "Jimmy Swings",
         "avatar_url": "https://assets.untappd.com/profile/2aebee39cee3d45b495150c44eb6dd97_300x300.jpg",
         "checked": 0,
-        "total": 11,
+        "total": 12,
         "pct": 0.0,
         "day_counts": [
           0,
@@ -11690,7 +11706,7 @@
         "display_name": "Chris S",
         "avatar_url": "https://assets.untappd.com/profile/9f6572f935833e212595d33af5d8e0bc_300x300.jpg",
         "checked": 0,
-        "total": 11,
+        "total": 12,
         "pct": 0.0,
         "day_counts": [
           0,
@@ -11705,7 +11721,7 @@
         "display_name": "Alen Pivo",
         "avatar_url": "https://assets.untappd.com/profile/137e84f4ad15bde4679712262e367639_300x300.jpg",
         "checked": 0,
-        "total": 11,
+        "total": 12,
         "pct": 0.0,
         "day_counts": [
           0,
