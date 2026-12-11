@@ -2,6 +2,38 @@
   "venue_id": 107565,
   "checkins": [
     {
+      "checkin_id": 1620742023,
+      "created_at": "Fri, 11 Dec 2026 09:58:06 +0000",
+      "user": "mw1414",
+      "checkin_comment": "Crikey. Strong and boozy. Like @Clare-beer \nNice chocolate notes. Cracker",
+      "beer_name": "The Decadent Imperial Pastry Stout",
+      "beer_id": 6744984,
+      "beer_label": "https://assets.untappd.com/site/beer_logos/beer-6744984_c0b72_sm.jpeg",
+      "beer_style": "Stout - Imperial / Double Pastry",
+      "beer_abv": 9.9,
+      "beer_auth_rating": null,
+      "beer_active": 1,
+      "brewery_name": "Three Tails Brewery",
+      "brewery_id": 491570,
+      "rating": 4.4
+    },
+    {
+      "checkin_id": 1620741807,
+      "created_at": "Fri, 11 Dec 2026 09:49:41 +0000",
+      "user": "ale_n",
+      "checkin_comment": "Faaaaarkd!!!",
+      "beer_name": "The Decadent Imperial Pastry Stout",
+      "beer_id": 6744984,
+      "beer_label": "https://assets.untappd.com/site/beer_logos/beer-6744984_c0b72_sm.jpeg",
+      "beer_style": "Stout - Imperial / Double Pastry",
+      "beer_abv": 9.9,
+      "beer_auth_rating": null,
+      "beer_active": 1,
+      "brewery_name": "Three Tails Brewery",
+      "brewery_id": 491570,
+      "rating": 3.75
+    },
+    {
       "checkin_id": 1620740538,
       "created_at": "Fri, 11 Dec 2026 09:02:31 +0000",
       "user": "TimmyRist",
