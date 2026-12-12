@@ -2,6 +2,38 @@
   "venue_id": 107565,
   "checkins": [
     {
+      "checkin_id": 1621038526,
+      "created_at": "Sat, 12 Dec 2026 04:17:57 +0000",
+      "user": "dapitz",
+      "checkin_comment": "",
+      "beer_name": "Bigger Badder Wolf - Double Modern WCIPA",
+      "beer_id": 6691524,
+      "beer_label": "https://assets.untappd.com/site/assets/images/temp/badge-beer-default.png",
+      "beer_style": "IPA - Imperial / Double",
+      "beer_abv": 8,
+      "beer_auth_rating": null,
+      "beer_active": 1,
+      "brewery_name": "Three Tails Brewery",
+      "brewery_id": 491570,
+      "rating": 3.8
+    },
+    {
+      "checkin_id": 1621037600,
+      "created_at": "Sat, 12 Dec 2026 04:09:11 +0000",
+      "user": "dapitz",
+      "checkin_comment": "",
+      "beer_name": "S*M*A*S*H Special Hops Citra",
+      "beer_id": 6522761,
+      "beer_label": "https://assets.untappd.com/site/assets/images/temp/badge-beer-default.png",
+      "beer_style": "Pale Ale - New England / Hazy",
+      "beer_abv": 4.6,
+      "beer_auth_rating": null,
+      "beer_active": 1,
+      "brewery_name": "Three Tails Brewery",
+      "brewery_id": 491570,
+      "rating": 3.8
+    },
+    {
       "checkin_id": 1621030254,
       "created_at": "Sat, 12 Dec 2026 03:15:40 +0000",
       "user": "TimmyRist",

@@ -11433,10 +11433,10 @@
     "breweries": [
       "Three Tails Brewery"
     ],
-    "checkins": 72,
+    "checkins": 74,
     "unique_beers": 13,
-    "total_checkins_that_week": 86,
-    "share_pct": 83.7,
+    "total_checkins_that_week": 88,
+    "share_pct": 84.1,
     "beers": [
       "Bigger Badder Wolf - Double Modern WCIPA",
       "Birra Non-filtrata (Italian Unfiltered Lager)",
@@ -11642,6 +11642,21 @@
         "rank": 1
       },
       {
+        "username": "dapitz",
+        "display_name": "Darren Apitz",
+        "avatar_url": "https://untappd.s3.amazonaws.com/profile/dedcbb386e1153ea9c46341ee1a0aa32_thumb.jpg",
+        "checked": 2,
+        "total": 12,
+        "pct": 16.7,
+        "day_counts": [
+          0,
+          0,
+          2,
+          0
+        ],
+        "rank": 2
+      },
+      {
         "username": "docta",
         "display_name": "Doc",
         "avatar_url": "https://assets.untappd.com/profile/12ac9bed5bacc11729f5f1cc1e14025c_300x300.jpg",
@@ -11651,21 +11666,6 @@
         "day_counts": [
           0,
           2,
-          0,
-          0
-        ],
-        "rank": 2
-      },
-      {
-        "username": "dapitz",
-        "display_name": "Darren Apitz",
-        "avatar_url": "https://untappd.s3.amazonaws.com/profile/dedcbb386e1153ea9c46341ee1a0aa32_thumb.jpg",
-        "checked": 0,
-        "total": 12,
-        "pct": 0.0,
-        "day_counts": [
-          0,
-          0,
           0,
           0
         ],
