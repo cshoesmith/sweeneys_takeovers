@@ -2,6 +2,22 @@
   "venue_id": 107565,
   "checkins": [
     {
+      "checkin_id": 1621447350,
+      "created_at": "Sun, 13 Dec 2026 06:29:05 +0000",
+      "user": "muoneutrino",
+      "checkin_comment": "",
+      "beer_name": "Special Hoperations Tactical IPA",
+      "beer_id": 7723524,
+      "beer_label": "https://assets.untappd.com/site/assets/images/temp/badge-beer-default.png",
+      "beer_style": "IPA - American",
+      "beer_abv": 6.7,
+      "beer_auth_rating": null,
+      "beer_active": 1,
+      "brewery_name": "Three Tails Brewery",
+      "brewery_id": 491570,
+      "rating": 4.25
+    },
+    {
       "checkin_id": 1621434790,
       "created_at": "Sun, 13 Dec 2026 03:45:36 +0000",
       "user": "virtualpete",
