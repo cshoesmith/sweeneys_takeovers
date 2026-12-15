@@ -2,6 +2,22 @@
   "venue_id": 107565,
   "checkins": [
     {
+      "checkin_id": 1621781011,
+      "created_at": "Tue, 15 Dec 2026 06:25:21 +0000",
+      "user": "coreymch",
+      "checkin_comment": "A banger",
+      "beer_name": "On Blast",
+      "beer_id": 7659976,
+      "beer_label": "https://assets.untappd.com/site/beer_logos/beer-7659976_d6502_sm.jpeg",
+      "beer_style": "IPA - Triple New England / Hazy",
+      "beer_abv": 10,
+      "beer_auth_rating": null,
+      "beer_active": 1,
+      "brewery_name": "Range Brewing",
+      "brewery_id": 392009,
+      "rating": 4.9
+    },
+    {
       "checkin_id": 1621779309,
       "created_at": "Tue, 15 Dec 2026 05:12:28 +0000",
       "user": "PhilBrau",
