@@ -2,6 +2,38 @@
   "venue_id": 107565,
   "checkins": [
     {
+      "checkin_id": 1621760145,
+      "created_at": "Tue, 15 Dec 2026 00:33:05 +0000",
+      "user": "Stubberzz",
+      "checkin_comment": "",
+      "beer_name": "Fursty Ferret",
+      "beer_id": 8932,
+      "beer_label": "https://assets.untappd.com/site/beer_logos/beer-8932_ae742_sm.jpeg",
+      "beer_style": "Bitter - Session / Ordinary",
+      "beer_abv": 4.4,
+      "beer_auth_rating": null,
+      "beer_active": 1,
+      "brewery_name": "Badger and Outland Beers (Hall & Woodhouse)",
+      "brewery_id": 1752,
+      "rating": 3.75
+    },
+    {
+      "checkin_id": 1621756627,
+      "created_at": "Tue, 15 Dec 2026 00:00:31 +0000",
+      "user": "Stubberzz",
+      "checkin_comment": "Nothing beats an English Pale on a hand pump.",
+      "beer_name": "Old Speckled Hen",
+      "beer_id": 7220745,
+      "beer_label": "https://assets.untappd.com/site/assets/images/temp/badge-beer-default.png",
+      "beer_style": "Pale Ale - English",
+      "beer_abv": 4.8,
+      "beer_auth_rating": null,
+      "beer_active": 1,
+      "brewery_name": "Greene King",
+      "brewery_id": 612,
+      "rating": 3.75
+    },
+    {
       "checkin_id": 1621671698,
       "created_at": "Mon, 14 Dec 2026 07:09:33 +0000",
       "user": "GFT",
