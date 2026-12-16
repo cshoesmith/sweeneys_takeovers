@@ -2,6 +2,38 @@
   "venue_id": 107565,
   "checkins": [
     {
+      "checkin_id": 1621913535,
+      "created_at": "Wed, 16 Dec 2026 09:34:00 +0000",
+      "user": "Schmoley2",
+      "checkin_comment": "Leftmost",
+      "beer_name": "Dredge Last Cast",
+      "beer_id": 6837364,
+      "beer_label": "https://assets.untappd.com/site/beer_logos/beer-6837364_406af_sm.jpeg",
+      "beer_style": "IPA - Imperial / Double New England / Hazy",
+      "beer_abv": 8,
+      "beer_auth_rating": null,
+      "beer_active": 1,
+      "brewery_name": "Garage Project",
+      "brewery_id": 14539,
+      "rating": 3.5
+    },
+    {
+      "checkin_id": 1621913523,
+      "created_at": "Wed, 16 Dec 2026 09:33:34 +0000",
+      "user": "Leedobbo",
+      "checkin_comment": "",
+      "beer_name": "Old Speckled Hen",
+      "beer_id": 7220745,
+      "beer_label": "https://assets.untappd.com/site/assets/images/temp/badge-beer-default.png",
+      "beer_style": "Pale Ale - English",
+      "beer_abv": 4.8,
+      "beer_auth_rating": null,
+      "beer_active": 1,
+      "brewery_name": "Greene King",
+      "brewery_id": 612,
+      "rating": 3.25
+    },
+    {
       "checkin_id": 1621913154,
       "created_at": "Wed, 16 Dec 2026 09:11:54 +0000",
       "user": "Schmoley2",
