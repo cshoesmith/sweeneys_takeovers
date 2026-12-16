@@ -2,6 +2,22 @@
   "venue_id": 107565,
   "checkins": [
     {
+      "checkin_id": 1621910863,
+      "created_at": "Wed, 16 Dec 2026 07:22:46 +0000",
+      "user": "tawny_frogmouth",
+      "checkin_comment": "That’s a wrap (at Sweeneys. Maybe.)",
+      "beer_name": "Dredge Last Cast",
+      "beer_id": 6837364,
+      "beer_label": "https://assets.untappd.com/site/beer_logos/beer-6837364_406af_sm.jpeg",
+      "beer_style": "IPA - Imperial / Double New England / Hazy",
+      "beer_abv": 8,
+      "beer_auth_rating": null,
+      "beer_active": 1,
+      "brewery_name": "Garage Project",
+      "brewery_id": 14539,
+      "rating": 4
+    },
+    {
       "checkin_id": 1621908950,
       "created_at": "Wed, 16 Dec 2026 06:04:16 +0000",
       "user": "ale_n",
