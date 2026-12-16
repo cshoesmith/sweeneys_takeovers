@@ -2,6 +2,22 @@
   "venue_id": 107565,
   "checkins": [
     {
+      "checkin_id": 1621920320,
+      "created_at": "Wed, 16 Dec 2026 13:15:49 +0000",
+      "user": "Schmoley2",
+      "checkin_comment": "",
+      "beer_name": "Fugu Milkshake",
+      "beer_id": 7696941,
+      "beer_label": "https://assets.untappd.com/site/beer_logos/beer-7696941_15501_sm.jpeg",
+      "beer_style": "IPA - Imperial / Double Milkshake",
+      "beer_abv": 8,
+      "beer_auth_rating": null,
+      "beer_active": 1,
+      "brewery_name": "Garage Project",
+      "brewery_id": 14539,
+      "rating": 3.5
+    },
+    {
       "checkin_id": 1621913535,
       "created_at": "Wed, 16 Dec 2026 09:34:00 +0000",
       "user": "Schmoley2",
