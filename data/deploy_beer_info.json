@@ -5921,6 +5921,19 @@
     "rating_count": 166,
     "brewery_name": "Garage Project"
   },
+  "7696941": {
+    "beer_id": 7696941,
+    "beer_name": "Fugu Milkshake",
+    "beer_label": "https://assets.untappd.com/site/beer_logos/beer-7696941_15501_sm.jpeg",
+    "beer_label_hd": "https://assets.untappd.com/site/beer_logos_hd/beer-7696941_f6e20_hd.jpeg",
+    "beer_style": "IPA - Imperial / Double Milkshake",
+    "beer_abv": 8,
+    "beer_ibu": 0,
+    "beer_description": "Warning: This delicious Oatcream Double IPA contains NO Fugu*.\r\n\r\nIt does, however, contain ludicrous amounts of plump oats and creamy lactose, balanced with extravagant additions of Citra, NZ Cascade, Riwaka & Dolcita creating a super lush hazy IPA that’s dripping with vanilla cream, ripe melon, nectarine, lemon, lime and tangerine. Go on, live dangerously (just not that dangerously).\r\n\r\n*That would be downright irresponsible!\r\n\r\nCONTAINS LACTOSE",
+    "rating_score": 4.07609,
+    "rating_count": 92,
+    "brewery_name": "Garage Project"
+  },
   "6757129": {
     "beer_id": 6757129,
     "beer_name": "Nine Point",
@@ -5932,6 +5945,19 @@
     "beer_description": "In Baltic Pagan Mythology, the sky balances on the antlers of a magical nine point stag. Inspired by this mighty beast, this Imperial Baltic Porter is brewed with floor malted Pilsner, Vienna, Munich, Double Roasted Crystal, and Black Malt, then fermented with lager yeast and cold conditioned. The result is a powerful black libation, with rich raisin and dried fig character, delicate chocolate, and a clean, smooth roast finish.",
     "rating_score": 3.99213,
     "rating_count": 235,
+    "brewery_name": "Garage Project"
+  },
+  "6655312": {
+    "beer_id": 6655312,
+    "beer_name": "Resin Head",
+    "beer_label": "https://assets.untappd.com/site/beer_logos/beer-6655312_988d1_sm.jpeg",
+    "beer_label_hd": "https://assets.untappd.com/site/beer_logos_hd/beer-6655312_4ec23_hd.jpeg",
+    "beer_style": "IPA - American",
+    "beer_abv": 7,
+    "beer_ibu": 0,
+    "beer_description": "Where’s your head at? This is Resin Head. Crisp, bright West Coast style IPA, brewed with a careful blend of Chinook, Centennial, Nelson Sauvin and Simcoe then finished with a shot of distilled hop oil. Sweet tropical fruit melds with punchy citrus and sticky hop resin top notes. What more could you want? Get your head in the game.",
+    "rating_score": 3.95491,
+    "rating_count": 1333,
     "brewery_name": "Garage Project"
   }
 }

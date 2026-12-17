@@ -11755,13 +11755,14 @@
     "breweries": [
       "Garage Project"
     ],
-    "checkins": 4,
-    "unique_beers": 4,
-    "total_checkins_that_week": 4,
+    "checkins": 5,
+    "unique_beers": 5,
+    "total_checkins_that_week": 5,
     "share_pct": 100.0,
     "beers": [
       "Dredge Last Cast",
       "FRESH IPA - DEC '26",
+      "Fugu Milkshake",
       "Nine Point",
       "Resin Head"
     ],
@@ -11795,6 +11796,20 @@
         "brewery_name": "Garage Project"
       },
       {
+        "beer_id": 7696941,
+        "beer_name": "Fugu Milkshake",
+        "beer_label": "https://assets.untappd.com/site/beer_logos/beer-7696941_15501_sm.jpeg",
+        "beer_style": "IPA - Imperial / Double Milkshake",
+        "beer_abv": 8,
+        "beer_auth_rating": null,
+        "beer_label_hd": "https://assets.untappd.com/site/beer_logos_hd/beer-7696941_f6e20_hd.jpeg",
+        "beer_ibu": 0,
+        "beer_description": "Warning: This delicious Oatcream Double IPA contains NO Fugu*.\r\n\r\nIt does, however, contain ludicrous amounts of plump oats and creamy lactose, balanced with extravagant additions of Citra, NZ Cascade, Riwaka & Dolcita creating a super lush hazy IPA that’s dripping with vanilla cream, ripe melon, nectarine, lemon, lime and tangerine. Go on, live dangerously (just not that dangerously).\r\n\r\n*That would be downright irresponsible!\r\n\r\nCONTAINS LACTOSE",
+        "rating_score": 4.07609,
+        "rating_count": 92,
+        "brewery_name": "Garage Project"
+      },
+      {
         "beer_id": 6757129,
         "beer_name": "Nine Point",
         "beer_label": "https://assets.untappd.com/site/beer_logos/beer-6757129_61a8d_sm.jpeg",
@@ -11814,7 +11829,13 @@
         "beer_label": "https://assets.untappd.com/site/beer_logos/beer-6655312_988d1_sm.jpeg",
         "beer_style": "IPA - American",
         "beer_abv": 7,
-        "beer_auth_rating": null
+        "beer_auth_rating": null,
+        "beer_label_hd": "https://assets.untappd.com/site/beer_logos_hd/beer-6655312_4ec23_hd.jpeg",
+        "beer_ibu": 0,
+        "beer_description": "Where’s your head at? This is Resin Head. Crisp, bright West Coast style IPA, brewed with a careful blend of Chinook, Centennial, Nelson Sauvin and Simcoe then finished with a shot of distilled hop oil. Sweet tropical fruit melds with punchy citrus and sticky hop resin top notes. What more could you want? Get your head in the game.",
+        "rating_score": 3.95491,
+        "rating_count": 1333,
+        "brewery_name": "Garage Project"
       }
     ],
     "source": "heuristic",
@@ -11824,7 +11845,7 @@
         "display_name": "Darren Apitz",
         "avatar_url": "https://untappd.s3.amazonaws.com/profile/dedcbb386e1153ea9c46341ee1a0aa32_thumb.jpg",
         "checked": 0,
-        "total": 4,
+        "total": 5,
         "pct": 0.0,
         "day_counts": [
           0,
@@ -11839,7 +11860,7 @@
         "display_name": "Doc",
         "avatar_url": "https://assets.untappd.com/profile/12ac9bed5bacc11729f5f1cc1e14025c_300x300.jpg",
         "checked": 0,
-        "total": 4,
+        "total": 5,
         "pct": 0.0,
         "day_counts": [
           0,
@@ -11854,7 +11875,7 @@
         "display_name": "Willy",
         "avatar_url": "https://untappd.s3.amazonaws.com/profile/69653f0b5f18fb5dc9818ab7fc7d62c3_thumb.JPG",
         "checked": 0,
-        "total": 4,
+        "total": 5,
         "pct": 0.0,
         "day_counts": [
           0,
@@ -11869,7 +11890,7 @@
         "display_name": "Jimmy Swings",
         "avatar_url": "https://assets.untappd.com/profile/2aebee39cee3d45b495150c44eb6dd97_300x300.jpg",
         "checked": 0,
-        "total": 4,
+        "total": 5,
         "pct": 0.0,
         "day_counts": [
           0,
@@ -11884,7 +11905,7 @@
         "display_name": "Chris S",
         "avatar_url": "https://assets.untappd.com/profile/9f6572f935833e212595d33af5d8e0bc_300x300.jpg",
         "checked": 0,
-        "total": 4,
+        "total": 5,
         "pct": 0.0,
         "day_counts": [
           0,
@@ -11899,7 +11920,7 @@
         "display_name": "Wardy",
         "avatar_url": "https://assets.untappd.com/profile/2caea8705d6907872756375e01ff15bb_300x300.jpg",
         "checked": 0,
-        "total": 4,
+        "total": 5,
         "pct": 0.0,
         "day_counts": [
           0,
@@ -11914,7 +11935,7 @@
         "display_name": "Alen Pivo",
         "avatar_url": "https://assets.untappd.com/profile/137e84f4ad15bde4679712262e367639_300x300.jpg",
         "checked": 0,
-        "total": 4,
+        "total": 5,
         "pct": 0.0,
         "day_counts": [
           0,
