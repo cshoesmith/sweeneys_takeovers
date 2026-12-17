@@ -5895,6 +5895,19 @@
     "rating_count": 34,
     "brewery_name": "Three Tails Brewery"
   },
+  "7682776": {
+    "beer_id": 7682776,
+    "beer_name": "Blunt Scythe",
+    "beer_label": "https://assets.untappd.com/site/beer_logos/beer-7682776_c4bff_sm.jpeg",
+    "beer_label_hd": "https://assets.untappd.com/site/beer_logos_hd/beer-7682776_c4bff_hd.jpeg",
+    "beer_style": "Pale Ale - American",
+    "beer_abv": 5.2,
+    "beer_ibu": 0,
+    "beer_description": "You shall reap what you sow. Blunt Scythe, Rye APA. US Chinook, Simcoe, Cascade and Strata hops bring punchy grapefruit citrus, warm spruce and a subtle hint of telltale cannabis resin, deftly balanced with juicy malt and a touch of rye spice. Don’t fear the Reaper.",
+    "rating_score": 3.822,
+    "rating_count": 100,
+    "brewery_name": "Garage Project"
+  },
   "6837364": {
     "beer_id": 6837364,
     "beer_name": "Dredge Last Cast",
@@ -5958,6 +5971,19 @@
     "beer_description": "All Killer, No Filler.\r\nBig Juicy Hops, Big Flavour.\r\n99.9% Carb Free.\r\n100% Good Shout.",
     "rating_score": 3.53872,
     "rating_count": 195,
+    "brewery_name": "Garage Project"
+  },
+  "6837368": {
+    "beer_id": 6837368,
+    "beer_name": "Into the Dead - Our Dankest Daze",
+    "beer_label": "https://assets.untappd.com/site/beer_logos/beer-6837368_b54e1_sm.jpeg",
+    "beer_label_hd": "https://assets.untappd.com/site/beer_logos_hd/beer-6837368_b54e1_hd.jpeg",
+    "beer_style": "IPA - American",
+    "beer_abv": 6,
+    "beer_ibu": 0,
+    "beer_description": "The hopocalypse is upon us. Our Dankest Daze, West Coast IPA, brewed with a killer line-up of Chinook, Centennial, Citra and Nelson Sauvin. A crisp, clean malt base, bursting with bright grapefruit citrus and dripping dank hop resin, all finished off with a delicious bitter bite. You can run, but you can’t hide.\r\n\r\nBrewed in collaboration with PikPok, creators of Into the Dead: Our Darkest Days, as part of our Kiwi Game Studio collab bundle, celebrating creativity and innovation in the New Zealand games industry.",
+    "rating_score": 3.92522,
+    "rating_count": 232,
     "brewery_name": "Garage Project"
   },
   "6757129": {
