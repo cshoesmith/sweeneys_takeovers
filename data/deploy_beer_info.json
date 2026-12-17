@@ -5934,6 +5934,32 @@
     "rating_count": 92,
     "brewery_name": "Garage Project"
   },
+  "3387267": {
+    "beer_id": 3387267,
+    "beer_name": "Golden Path",
+    "beer_label": "https://assets.untappd.com/site/beer_logos/beer-3387267_a918f_sm.jpeg",
+    "beer_label_hd": "https://assets.untappd.com/site/beer_logos_hd/beer-3387267_a918f_hd.jpeg",
+    "beer_style": "IPA - Session New England / Hazy",
+    "beer_abv": 4,
+    "beer_ibu": 0,
+    "beer_description": "A juicy, hazy, hop bomb with a surprisingly restrained alcohol content. A generous addition of Golden Naked Oats and Mosaic, Columbus and Strata hops create a beer bursting with flavour, with a balance and body belying its moderate strength. A delicious hoppy offering that’s more than a match for even the richest burger.",
+    "rating_score": 3.67983,
+    "rating_count": 7787,
+    "brewery_name": "Garage Project"
+  },
+  "6852860": {
+    "beer_id": 6852860,
+    "beer_name": "Good Shout Hazy",
+    "beer_label": "https://assets.untappd.com/site/beer_logos/beer-6852860_783ed_sm.jpeg",
+    "beer_label_hd": "https://assets.untappd.com/site/beer_logos_hd/beer-6852860_783ed_hd.jpeg",
+    "beer_style": "IPA - New England / Hazy",
+    "beer_abv": 4,
+    "beer_ibu": 0,
+    "beer_description": "All Killer, No Filler.\r\nBig Juicy Hops, Big Flavour.\r\n99.9% Carb Free.\r\n100% Good Shout.",
+    "rating_score": 3.53872,
+    "rating_count": 195,
+    "brewery_name": "Garage Project"
+  },
   "6757129": {
     "beer_id": 6757129,
     "beer_name": "Nine Point",
