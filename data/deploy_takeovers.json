@@ -11755,15 +11755,16 @@
     "breweries": [
       "Garage Project"
     ],
-    "checkins": 5,
-    "unique_beers": 5,
-    "total_checkins_that_week": 5,
+    "checkins": 8,
+    "unique_beers": 6,
+    "total_checkins_that_week": 8,
     "share_pct": 100.0,
     "beers": [
       "Dredge Last Cast",
       "FRESH IPA - DEC '26",
       "Fugu Milkshake",
       "Nine Point",
+      "Pernicious Weed",
       "Resin Head"
     ],
     "beer_details": [
@@ -11824,6 +11825,20 @@
         "brewery_name": "Garage Project"
       },
       {
+        "beer_id": 69204,
+        "beer_name": "Pernicious Weed",
+        "beer_label": "https://assets.untappd.com/site/beer_logos/beer-PerniciousWeed_69204.jpeg",
+        "beer_style": "IPA - Imperial / Double",
+        "beer_abv": 8,
+        "beer_auth_rating": null,
+        "beer_label_hd": "https://assets.untappd.com/site/beer_logos/beer-PerniciousWeed_69204.jpeg",
+        "beer_ibu": 80,
+        "beer_description": "The arrival of hops to the brewing scene in England in the 1500’s led to a moral panic. Hops were condemned as a “wicked and pernicious weed”, one which would lead to the erosion of social and moral standards. Thank goodness they were right. Here’s hoping that our homage to the original pernicious weed continues this gradual decline. Organic Rakau and whole cone Nelson Sauvin go head to head in this strong, golden, hoppy brew. Bitter, yes. Intensely hoppy, absolutely. Too much, never.",
+        "rating_score": 3.90368,
+        "rating_count": 33336,
+        "brewery_name": "Garage Project"
+      },
+      {
         "beer_id": 6655312,
         "beer_name": "Resin Head",
         "beer_label": "https://assets.untappd.com/site/beer_logos/beer-6655312_988d1_sm.jpeg",
@@ -11845,7 +11860,7 @@
         "display_name": "Darren Apitz",
         "avatar_url": "https://untappd.s3.amazonaws.com/profile/dedcbb386e1153ea9c46341ee1a0aa32_thumb.jpg",
         "checked": 0,
-        "total": 5,
+        "total": 6,
         "pct": 0.0,
         "day_counts": [
           0,
@@ -11860,7 +11875,7 @@
         "display_name": "Doc",
         "avatar_url": "https://assets.untappd.com/profile/12ac9bed5bacc11729f5f1cc1e14025c_300x300.jpg",
         "checked": 0,
-        "total": 5,
+        "total": 6,
         "pct": 0.0,
         "day_counts": [
           0,
@@ -11875,7 +11890,7 @@
         "display_name": "Willy",
         "avatar_url": "https://untappd.s3.amazonaws.com/profile/69653f0b5f18fb5dc9818ab7fc7d62c3_thumb.JPG",
         "checked": 0,
-        "total": 5,
+        "total": 6,
         "pct": 0.0,
         "day_counts": [
           0,
@@ -11890,7 +11905,7 @@
         "display_name": "Jimmy Swings",
         "avatar_url": "https://assets.untappd.com/profile/2aebee39cee3d45b495150c44eb6dd97_300x300.jpg",
         "checked": 0,
-        "total": 5,
+        "total": 6,
         "pct": 0.0,
         "day_counts": [
           0,
@@ -11905,7 +11920,7 @@
         "display_name": "Chris S",
         "avatar_url": "https://assets.untappd.com/profile/9f6572f935833e212595d33af5d8e0bc_300x300.jpg",
         "checked": 0,
-        "total": 5,
+        "total": 6,
         "pct": 0.0,
         "day_counts": [
           0,
@@ -11920,7 +11935,7 @@
         "display_name": "Wardy",
         "avatar_url": "https://assets.untappd.com/profile/2caea8705d6907872756375e01ff15bb_300x300.jpg",
         "checked": 0,
-        "total": 5,
+        "total": 6,
         "pct": 0.0,
         "day_counts": [
           0,
@@ -11935,7 +11950,7 @@
         "display_name": "Alen Pivo",
         "avatar_url": "https://assets.untappd.com/profile/137e84f4ad15bde4679712262e367639_300x300.jpg",
         "checked": 0,
-        "total": 5,
+        "total": 6,
         "pct": 0.0,
         "day_counts": [
           0,

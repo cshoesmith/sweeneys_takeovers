@@ -5947,6 +5947,19 @@
     "rating_count": 235,
     "brewery_name": "Garage Project"
   },
+  "69204": {
+    "beer_id": 69204,
+    "beer_name": "Pernicious Weed",
+    "beer_label": "https://assets.untappd.com/site/beer_logos/beer-PerniciousWeed_69204.jpeg",
+    "beer_label_hd": "https://assets.untappd.com/site/beer_logos/beer-PerniciousWeed_69204.jpeg",
+    "beer_style": "IPA - Imperial / Double",
+    "beer_abv": 8,
+    "beer_ibu": 80,
+    "beer_description": "The arrival of hops to the brewing scene in England in the 1500’s led to a moral panic. Hops were condemned as a “wicked and pernicious weed”, one which would lead to the erosion of social and moral standards. Thank goodness they were right. Here’s hoping that our homage to the original pernicious weed continues this gradual decline. Organic Rakau and whole cone Nelson Sauvin go head to head in this strong, golden, hoppy brew. Bitter, yes. Intensely hoppy, absolutely. Too much, never.",
+    "rating_score": 3.90368,
+    "rating_count": 33336,
+    "brewery_name": "Garage Project"
+  },
   "6655312": {
     "beer_id": 6655312,
     "beer_name": "Resin Head",
