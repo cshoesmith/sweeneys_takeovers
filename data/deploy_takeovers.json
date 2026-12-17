@@ -11748,5 +11748,182 @@
         "rank": 7
       }
     ]
+  },
+  {
+    "date": "2026-12-17",
+    "brewery": "Garage Project",
+    "breweries": [
+      "Garage Project"
+    ],
+    "checkins": 4,
+    "unique_beers": 4,
+    "total_checkins_that_week": 4,
+    "share_pct": 100.0,
+    "beers": [
+      "Dredge Last Cast",
+      "FRESH IPA - DEC '26",
+      "Nine Point",
+      "Resin Head"
+    ],
+    "beer_details": [
+      {
+        "beer_id": 6837364,
+        "beer_name": "Dredge Last Cast",
+        "beer_label": "https://assets.untappd.com/site/beer_logos/beer-6837364_406af_sm.jpeg",
+        "beer_style": "IPA - Imperial / Double New England / Hazy",
+        "beer_abv": 8,
+        "beer_auth_rating": null,
+        "beer_label_hd": "https://assets.untappd.com/site/beer_logos_hd/beer-6837364_406af_hd.jpeg",
+        "beer_ibu": 0,
+        "beer_description": "The fog’s rolling in.\r\n\r\nIt’s getting late, time for a Last Cast? Unfathomably lush, hazy Oat Cream IIPA, brewed with a boat load of oats and full cream lactose, then double dry hopped with Mosaic, Motueka, Dolcita and Riwaka for an incredibly smooth mouthfeel and huge tropical fruit and citrus flavour. Dive into its hazy depths, but beware what lies within!\r\n\r\nBrewed in collaboration with Black Salt Games, creators of DREDGE, as part of our Kiwi Game Studio collab bundle, celebrating creativity and innovation in the New Zealand games industry.",
+        "rating_score": 4.14757,
+        "rating_count": 329,
+        "brewery_name": "Garage Project"
+      },
+      {
+        "beer_id": 7710071,
+        "beer_name": "FRESH IPA - DEC '26",
+        "beer_label": "https://assets.untappd.com/site/beer_logos/beer-7710071_29f17_sm.jpeg",
+        "beer_style": "IPA - New England / Hazy",
+        "beer_abv": 7,
+        "beer_auth_rating": null,
+        "beer_label_hd": "https://assets.untappd.com/site/beer_logos_hd/beer-7710071_29f17_hd.jpeg",
+        "beer_ibu": 0,
+        "beer_description": "Our 100th FRESH monthly release! FRESH December is brewed with New Zealand Pilsner malt, oats and chit wheat, with a generous helping of Citra, Motueka, Audacia and Galaxy hops. A beguiling aroma of sweet peach, vanilla cream and mandarin leads into a huge punch of orange candy citrus, sweet passionfruit, herbal bitters and resinous dankness. Rich, juicy and almost chewy, with a grippy hop character. Icky sticky moreish stuff. Here’s to 100 FRESHES!",
+        "rating_score": 4.13705,
+        "rating_count": 166,
+        "brewery_name": "Garage Project"
+      },
+      {
+        "beer_id": 6757129,
+        "beer_name": "Nine Point",
+        "beer_label": "https://assets.untappd.com/site/beer_logos/beer-6757129_61a8d_sm.jpeg",
+        "beer_style": "Porter - Imperial / Double Baltic",
+        "beer_abv": 9,
+        "beer_auth_rating": null,
+        "beer_label_hd": "https://assets.untappd.com/site/beer_logos_hd/beer-6757129_61a8d_hd.jpeg",
+        "beer_ibu": 0,
+        "beer_description": "In Baltic Pagan Mythology, the sky balances on the antlers of a magical nine point stag. Inspired by this mighty beast, this Imperial Baltic Porter is brewed with floor malted Pilsner, Vienna, Munich, Double Roasted Crystal, and Black Malt, then fermented with lager yeast and cold conditioned. The result is a powerful black libation, with rich raisin and dried fig character, delicate chocolate, and a clean, smooth roast finish.",
+        "rating_score": 3.99213,
+        "rating_count": 235,
+        "brewery_name": "Garage Project"
+      },
+      {
+        "beer_id": 6655312,
+        "beer_name": "Resin Head",
+        "beer_label": "https://assets.untappd.com/site/beer_logos/beer-6655312_988d1_sm.jpeg",
+        "beer_style": "IPA - American",
+        "beer_abv": 7,
+        "beer_auth_rating": null
+      }
+    ],
+    "source": "heuristic",
+    "member_results": [
+      {
+        "username": "dapitz",
+        "display_name": "Darren Apitz",
+        "avatar_url": "https://untappd.s3.amazonaws.com/profile/dedcbb386e1153ea9c46341ee1a0aa32_thumb.jpg",
+        "checked": 0,
+        "total": 4,
+        "pct": 0.0,
+        "day_counts": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "rank": 1
+      },
+      {
+        "username": "docta",
+        "display_name": "Doc",
+        "avatar_url": "https://assets.untappd.com/profile/12ac9bed5bacc11729f5f1cc1e14025c_300x300.jpg",
+        "checked": 0,
+        "total": 4,
+        "pct": 0.0,
+        "day_counts": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "rank": 2
+      },
+      {
+        "username": "hiriser",
+        "display_name": "Willy",
+        "avatar_url": "https://untappd.s3.amazonaws.com/profile/69653f0b5f18fb5dc9818ab7fc7d62c3_thumb.JPG",
+        "checked": 0,
+        "total": 4,
+        "pct": 0.0,
+        "day_counts": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "rank": 3
+      },
+      {
+        "username": "jimmy-swings",
+        "display_name": "Jimmy Swings",
+        "avatar_url": "https://assets.untappd.com/profile/2aebee39cee3d45b495150c44eb6dd97_300x300.jpg",
+        "checked": 0,
+        "total": 4,
+        "pct": 0.0,
+        "day_counts": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "rank": 4
+      },
+      {
+        "username": "lightbeerking",
+        "display_name": "Chris S",
+        "avatar_url": "https://assets.untappd.com/profile/9f6572f935833e212595d33af5d8e0bc_300x300.jpg",
+        "checked": 0,
+        "total": 4,
+        "pct": 0.0,
+        "day_counts": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "rank": 5
+      },
+      {
+        "username": "mw1414",
+        "display_name": "Wardy",
+        "avatar_url": "https://assets.untappd.com/profile/2caea8705d6907872756375e01ff15bb_300x300.jpg",
+        "checked": 0,
+        "total": 4,
+        "pct": 0.0,
+        "day_counts": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "rank": 6
+      },
+      {
+        "username": "pivo_king",
+        "display_name": "Alen Pivo",
+        "avatar_url": "https://assets.untappd.com/profile/137e84f4ad15bde4679712262e367639_300x300.jpg",
+        "checked": 0,
+        "total": 4,
+        "pct": 0.0,
+        "day_counts": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "rank": 7
+      }
+    ]
   }
 ]
