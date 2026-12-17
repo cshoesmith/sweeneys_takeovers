@@ -2,6 +2,22 @@
   "venue_id": 107565,
   "checkins": [
     {
+      "checkin_id": 1622057158,
+      "created_at": "Thu, 17 Dec 2026 06:26:58 +0000",
+      "user": "skphilip22",
+      "checkin_comment": "",
+      "beer_name": "Dredge Last Cast",
+      "beer_id": 6837364,
+      "beer_label": "https://assets.untappd.com/site/beer_logos/beer-6837364_406af_sm.jpeg",
+      "beer_style": "IPA - Imperial / Double New England / Hazy",
+      "beer_abv": 8,
+      "beer_auth_rating": null,
+      "beer_active": 1,
+      "brewery_name": "Garage Project",
+      "brewery_id": 14539,
+      "rating": 4.25
+    },
+    {
       "checkin_id": 1622054156,
       "created_at": "Thu, 17 Dec 2026 04:54:57 +0000",
       "user": "davidpgibbs",
