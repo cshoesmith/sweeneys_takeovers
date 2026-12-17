@@ -11755,12 +11755,13 @@
     "breweries": [
       "Garage Project"
     ],
-    "checkins": 24,
-    "unique_beers": 10,
-    "total_checkins_that_week": 24,
+    "checkins": 29,
+    "unique_beers": 11,
+    "total_checkins_that_week": 29,
     "share_pct": 100.0,
     "beers": [
       "Blunt Scythe",
+      "Chance, Luck & Magic 2025",
       "Dredge Last Cast",
       "FRESH IPA - DEC '26",
       "Fugu Milkshake",
@@ -11784,6 +11785,20 @@
         "beer_description": "You shall reap what you sow. Blunt Scythe, Rye APA. US Chinook, Simcoe, Cascade and Strata hops bring punchy grapefruit citrus, warm spruce and a subtle hint of telltale cannabis resin, deftly balanced with juicy malt and a touch of rye spice. Don’t fear the Reaper.",
         "rating_score": 3.822,
         "rating_count": 100,
+        "brewery_name": "Garage Project"
+      },
+      {
+        "beer_id": 6794919,
+        "beer_name": "Chance, Luck & Magic 2025",
+        "beer_label": "https://assets.untappd.com/site/beer_logos/beer-6794919_784e2_sm.jpeg",
+        "beer_style": "Wild Ale - Other",
+        "beer_abv": 8,
+        "beer_auth_rating": null,
+        "beer_label_hd": "https://assets.untappd.com/site/beer_logos_hd/beer-6794919_784e2_hd.jpeg",
+        "beer_ibu": 50,
+        "beer_description": "The ultimate expression of Wild Workshop’s inner city terroir. An artful blend of five years’ worth of 100% spontaneously fermented beer, aged in French oak, creating a complex and beautifully balanced beer with tart fruit notes and a superbly dry finish. The result of five years’ hard work, and a little chance, luck and magic.",
+        "rating_score": 3.86847,
+        "rating_count": 203,
         "brewery_name": "Garage Project"
       },
       {
@@ -11920,7 +11935,7 @@
         "display_name": "Darren Apitz",
         "avatar_url": "https://untappd.s3.amazonaws.com/profile/dedcbb386e1153ea9c46341ee1a0aa32_thumb.jpg",
         "checked": 0,
-        "total": 10,
+        "total": 11,
         "pct": 0.0,
         "day_counts": [
           0,
@@ -11935,7 +11950,7 @@
         "display_name": "Doc",
         "avatar_url": "https://assets.untappd.com/profile/12ac9bed5bacc11729f5f1cc1e14025c_300x300.jpg",
         "checked": 0,
-        "total": 10,
+        "total": 11,
         "pct": 0.0,
         "day_counts": [
           0,
@@ -11950,7 +11965,7 @@
         "display_name": "Willy",
         "avatar_url": "https://untappd.s3.amazonaws.com/profile/69653f0b5f18fb5dc9818ab7fc7d62c3_thumb.JPG",
         "checked": 0,
-        "total": 10,
+        "total": 11,
         "pct": 0.0,
         "day_counts": [
           0,
@@ -11965,7 +11980,7 @@
         "display_name": "Jimmy Swings",
         "avatar_url": "https://assets.untappd.com/profile/2aebee39cee3d45b495150c44eb6dd97_300x300.jpg",
         "checked": 0,
-        "total": 10,
+        "total": 11,
         "pct": 0.0,
         "day_counts": [
           0,
@@ -11980,7 +11995,7 @@
         "display_name": "Chris S",
         "avatar_url": "https://assets.untappd.com/profile/9f6572f935833e212595d33af5d8e0bc_300x300.jpg",
         "checked": 0,
-        "total": 10,
+        "total": 11,
         "pct": 0.0,
         "day_counts": [
           0,
@@ -11995,7 +12010,7 @@
         "display_name": "Wardy",
         "avatar_url": "https://assets.untappd.com/profile/2caea8705d6907872756375e01ff15bb_300x300.jpg",
         "checked": 0,
-        "total": 10,
+        "total": 11,
         "pct": 0.0,
         "day_counts": [
           0,
@@ -12010,7 +12025,7 @@
         "display_name": "Alen Pivo",
         "avatar_url": "https://assets.untappd.com/profile/137e84f4ad15bde4679712262e367639_300x300.jpg",
         "checked": 0,
-        "total": 10,
+        "total": 11,
         "pct": 0.0,
         "day_counts": [
           0,

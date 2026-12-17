@@ -5908,6 +5908,19 @@
     "rating_count": 100,
     "brewery_name": "Garage Project"
   },
+  "6794919": {
+    "beer_id": 6794919,
+    "beer_name": "Chance, Luck & Magic 2025",
+    "beer_label": "https://assets.untappd.com/site/beer_logos/beer-6794919_784e2_sm.jpeg",
+    "beer_label_hd": "https://assets.untappd.com/site/beer_logos_hd/beer-6794919_784e2_hd.jpeg",
+    "beer_style": "Wild Ale - Other",
+    "beer_abv": 8,
+    "beer_ibu": 50,
+    "beer_description": "The ultimate expression of Wild Workshop’s inner city terroir. An artful blend of five years’ worth of 100% spontaneously fermented beer, aged in French oak, creating a complex and beautifully balanced beer with tart fruit notes and a superbly dry finish. The result of five years’ hard work, and a little chance, luck and magic.",
+    "rating_score": 3.86847,
+    "rating_count": 203,
+    "brewery_name": "Garage Project"
+  },
   "6837364": {
     "beer_id": 6837364,
     "beer_name": "Dredge Last Cast",
