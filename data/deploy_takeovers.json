@@ -11755,9 +11755,9 @@
     "breweries": [
       "Garage Project"
     ],
-    "checkins": 63,
-    "unique_beers": 16,
-    "total_checkins_that_week": 63,
+    "checkins": 69,
+    "unique_beers": 17,
+    "total_checkins_that_week": 69,
     "share_pct": 100.0,
     "beers": [
       "Black Milk",
@@ -11769,6 +11769,7 @@
       "Fugu Milkshake",
       "Golden Path",
       "Good Shout Hazy",
+      "Hazy Pernicious Weed",
       "Hāpi Daze",
       "Into the Dead - Our Dankest Daze",
       "Nine Point",
@@ -11905,6 +11906,20 @@
         "brewery_name": "Garage Project"
       },
       {
+        "beer_id": 5953789,
+        "beer_name": "Hazy Pernicious Weed",
+        "beer_label": "https://assets.untappd.com/site/beer_logos/beer-5953789_04c61_sm.jpeg",
+        "beer_style": "IPA - New England / Hazy",
+        "beer_abv": 6,
+        "beer_auth_rating": null,
+        "beer_label_hd": "https://assets.untappd.com/site/beer_logos_hd/beer-5953789_04c61_hd.jpeg",
+        "beer_ibu": 0,
+        "beer_description": "The monster hop has taken a new form. The same all-star cast of New Zealand grown Nelson Sauvin and Rakau hops, now shrouded in haze. Juicy grapefruit, passionfruit and dank resin, fused in a swirling otherworldly Hazy IPA. The beast is back.\r\n\r\nArt By - Tim Gibson",
+        "rating_score": 3.89917,
+        "rating_count": 3004,
+        "brewery_name": "Garage Project"
+      },
+      {
         "beer_id": 72651,
         "beer_name": "Hāpi Daze",
         "beer_label": "https://assets.untappd.com/site/beer_logos/beer-72651_a0536_sm.jpeg",
@@ -12009,12 +12024,12 @@
         "username": "mw1414",
         "display_name": "Wardy",
         "avatar_url": "https://assets.untappd.com/profile/2caea8705d6907872756375e01ff15bb_300x300.jpg",
-        "checked": 8,
-        "total": 16,
-        "pct": 50.0,
+        "checked": 9,
+        "total": 17,
+        "pct": 52.9,
         "day_counts": [
           0,
-          8,
+          9,
           0,
           0
         ],
@@ -12024,12 +12039,12 @@
         "username": "lightbeerking",
         "display_name": "Chris S",
         "avatar_url": "https://assets.untappd.com/profile/9f6572f935833e212595d33af5d8e0bc_300x300.jpg",
-        "checked": 2,
-        "total": 16,
-        "pct": 12.5,
+        "checked": 3,
+        "total": 17,
+        "pct": 17.6,
         "day_counts": [
           0,
-          2,
+          3,
           0,
           0
         ],
@@ -12040,8 +12055,8 @@
         "display_name": "Doc",
         "avatar_url": "https://assets.untappd.com/profile/12ac9bed5bacc11729f5f1cc1e14025c_300x300.jpg",
         "checked": 1,
-        "total": 16,
-        "pct": 6.2,
+        "total": 17,
+        "pct": 5.9,
         "day_counts": [
           0,
           1,
@@ -12055,7 +12070,7 @@
         "display_name": "Darren Apitz",
         "avatar_url": "https://untappd.s3.amazonaws.com/profile/dedcbb386e1153ea9c46341ee1a0aa32_thumb.jpg",
         "checked": 0,
-        "total": 16,
+        "total": 17,
         "pct": 0.0,
         "day_counts": [
           0,
@@ -12070,7 +12085,7 @@
         "display_name": "Willy",
         "avatar_url": "https://untappd.s3.amazonaws.com/profile/69653f0b5f18fb5dc9818ab7fc7d62c3_thumb.JPG",
         "checked": 0,
-        "total": 16,
+        "total": 17,
         "pct": 0.0,
         "day_counts": [
           0,
@@ -12085,7 +12100,7 @@
         "display_name": "Jimmy Swings",
         "avatar_url": "https://assets.untappd.com/profile/2aebee39cee3d45b495150c44eb6dd97_300x300.jpg",
         "checked": 0,
-        "total": 16,
+        "total": 17,
         "pct": 0.0,
         "day_counts": [
           0,
@@ -12100,7 +12115,7 @@
         "display_name": "Alen Pivo",
         "avatar_url": "https://assets.untappd.com/profile/137e84f4ad15bde4679712262e367639_300x300.jpg",
         "checked": 0,
-        "total": 16,
+        "total": 17,
         "pct": 0.0,
         "day_counts": [
           0,

@@ -6012,6 +6012,19 @@
     "rating_count": 195,
     "brewery_name": "Garage Project"
   },
+  "5953789": {
+    "beer_id": 5953789,
+    "beer_name": "Hazy Pernicious Weed",
+    "beer_label": "https://assets.untappd.com/site/beer_logos/beer-5953789_04c61_sm.jpeg",
+    "beer_label_hd": "https://assets.untappd.com/site/beer_logos_hd/beer-5953789_04c61_hd.jpeg",
+    "beer_style": "IPA - New England / Hazy",
+    "beer_abv": 6,
+    "beer_ibu": 0,
+    "beer_description": "The monster hop has taken a new form. The same all-star cast of New Zealand grown Nelson Sauvin and Rakau hops, now shrouded in haze. Juicy grapefruit, passionfruit and dank resin, fused in a swirling otherworldly Hazy IPA. The beast is back.\r\n\r\nArt By - Tim Gibson",
+    "rating_score": 3.89917,
+    "rating_count": 3004,
+    "brewery_name": "Garage Project"
+  },
   "72651": {
     "beer_id": 72651,
     "beer_name": "Hāpi Daze",
