@@ -11755,21 +11755,23 @@
     "breweries": [
       "Garage Project"
     ],
-    "checkins": 78,
-    "unique_beers": 18,
-    "total_checkins_that_week": 78,
+    "checkins": 83,
+    "unique_beers": 20,
+    "total_checkins_that_week": 83,
     "share_pct": 100.0,
     "beers": [
       "Black Milk",
       "Blunt Scythe",
       "Bush Bash",
       "Chance, Luck & Magic 2025",
+      "Chipper",
       "Dredge Last Cast",
       "FRESH IPA - DEC '26",
       "Fugu Milkshake",
       "Golden Path",
       "Good Shout Hazy",
       "Hazy Pernicious Weed",
+      "Hello Sunshine",
       "Hāpi Daze",
       "Into the Dead - Our Dankest Daze",
       "Los Gatos",
@@ -11834,6 +11836,20 @@
         "beer_description": "The ultimate expression of Wild Workshop’s inner city terroir. An artful blend of five years’ worth of 100% spontaneously fermented beer, aged in French oak, creating a complex and beautifully balanced beer with tart fruit notes and a superbly dry finish. The result of five years’ hard work, and a little chance, luck and magic.",
         "rating_score": 3.86847,
         "rating_count": 203,
+        "brewery_name": "Garage Project"
+      },
+      {
+        "beer_id": 4972066,
+        "beer_name": "Chipper",
+        "beer_label": "https://assets.untappd.com/site/beer_logos/beer-4972066_c6cb3_sm.jpeg",
+        "beer_style": "Pale Ale - New England / Hazy",
+        "beer_abv": 5,
+        "beer_auth_rating": null,
+        "beer_label_hd": "https://assets.untappd.com/site/beer_logos_hd/beer-4972066_0f004_hd.jpeg",
+        "beer_ibu": 0,
+        "beer_description": "A cheerful, upbeat little hazy. Brewed with plump, juicy NZ grown barley and oats and a choice selection of our favourite hops to produce a smooth, easy drinking beer, loaded with lush tropical fruit juice flavour and aroma. Delicious - pure and simple.",
+        "rating_score": 3.65412,
+        "rating_count": 4142,
         "brewery_name": "Garage Project"
       },
       {
@@ -11918,6 +11934,20 @@
         "beer_description": "The monster hop has taken a new form. The same all-star cast of New Zealand grown Nelson Sauvin and Rakau hops, now shrouded in haze. Juicy grapefruit, passionfruit and dank resin, fused in a swirling otherworldly Hazy IPA. The beast is back.\r\n\r\nArt By - Tim Gibson",
         "rating_score": 3.89917,
         "rating_count": 3004,
+        "brewery_name": "Garage Project"
+      },
+      {
+        "beer_id": 6960882,
+        "beer_name": "Hello Sunshine",
+        "beer_label": "https://assets.untappd.com/site/beer_logos/beer-6960882_9a6c8_sm.jpeg",
+        "beer_style": "IPA - New England / Hazy",
+        "beer_abv": 6.5,
+        "beer_auth_rating": null,
+        "beer_label_hd": "https://assets.untappd.com/site/beer_logos_hd/beer-6960882_9a6c8_hd.jpeg",
+        "beer_ibu": 0,
+        "beer_description": "Seeker are swinging into town and they’ve brought the blue skies with them. Hello Sunshine, juicy lush IPA, loaded with white wheat, plump oats and a radiant blend of Motueka, Eclipse & Dolcita. Smooth, glowing golden haze, packed with sun soaked peach, nectarine, tangerine, coconut and pineapple cream. Let the sunshine in!",
+        "rating_score": 3.92338,
+        "rating_count": 201,
         "brewery_name": "Garage Project"
       },
       {
@@ -12039,12 +12069,12 @@
         "username": "mw1414",
         "display_name": "Wardy",
         "avatar_url": "https://assets.untappd.com/profile/2caea8705d6907872756375e01ff15bb_300x300.jpg",
-        "checked": 10,
-        "total": 18,
-        "pct": 55.6,
+        "checked": 11,
+        "total": 20,
+        "pct": 55.0,
         "day_counts": [
           0,
-          10,
+          11,
           0,
           0
         ],
@@ -12054,12 +12084,12 @@
         "username": "lightbeerking",
         "display_name": "Chris S",
         "avatar_url": "https://assets.untappd.com/profile/9f6572f935833e212595d33af5d8e0bc_300x300.jpg",
-        "checked": 5,
-        "total": 18,
-        "pct": 27.8,
+        "checked": 7,
+        "total": 20,
+        "pct": 35.0,
         "day_counts": [
           0,
-          5,
+          7,
           0,
           0
         ],
@@ -12070,8 +12100,8 @@
         "display_name": "Doc",
         "avatar_url": "https://assets.untappd.com/profile/12ac9bed5bacc11729f5f1cc1e14025c_300x300.jpg",
         "checked": 1,
-        "total": 18,
-        "pct": 5.6,
+        "total": 20,
+        "pct": 5.0,
         "day_counts": [
           0,
           1,
@@ -12085,7 +12115,7 @@
         "display_name": "Darren Apitz",
         "avatar_url": "https://untappd.s3.amazonaws.com/profile/dedcbb386e1153ea9c46341ee1a0aa32_thumb.jpg",
         "checked": 0,
-        "total": 18,
+        "total": 20,
         "pct": 0.0,
         "day_counts": [
           0,
@@ -12100,7 +12130,7 @@
         "display_name": "Willy",
         "avatar_url": "https://untappd.s3.amazonaws.com/profile/69653f0b5f18fb5dc9818ab7fc7d62c3_thumb.JPG",
         "checked": 0,
-        "total": 18,
+        "total": 20,
         "pct": 0.0,
         "day_counts": [
           0,
@@ -12115,7 +12145,7 @@
         "display_name": "Jimmy Swings",
         "avatar_url": "https://assets.untappd.com/profile/2aebee39cee3d45b495150c44eb6dd97_300x300.jpg",
         "checked": 0,
-        "total": 18,
+        "total": 20,
         "pct": 0.0,
         "day_counts": [
           0,
@@ -12130,7 +12160,7 @@
         "display_name": "Alen Pivo",
         "avatar_url": "https://assets.untappd.com/profile/137e84f4ad15bde4679712262e367639_300x300.jpg",
         "checked": 0,
-        "total": 18,
+        "total": 20,
         "pct": 0.0,
         "day_counts": [
           0,

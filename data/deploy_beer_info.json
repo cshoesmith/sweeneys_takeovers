@@ -5947,6 +5947,19 @@
     "rating_count": 203,
     "brewery_name": "Garage Project"
   },
+  "4972066": {
+    "beer_id": 4972066,
+    "beer_name": "Chipper",
+    "beer_label": "https://assets.untappd.com/site/beer_logos/beer-4972066_c6cb3_sm.jpeg",
+    "beer_label_hd": "https://assets.untappd.com/site/beer_logos_hd/beer-4972066_0f004_hd.jpeg",
+    "beer_style": "Pale Ale - New England / Hazy",
+    "beer_abv": 5,
+    "beer_ibu": 0,
+    "beer_description": "A cheerful, upbeat little hazy. Brewed with plump, juicy NZ grown barley and oats and a choice selection of our favourite hops to produce a smooth, easy drinking beer, loaded with lush tropical fruit juice flavour and aroma. Delicious - pure and simple.",
+    "rating_score": 3.65412,
+    "rating_count": 4142,
+    "brewery_name": "Garage Project"
+  },
   "6837364": {
     "beer_id": 6837364,
     "beer_name": "Dredge Last Cast",
@@ -6023,6 +6036,19 @@
     "beer_description": "The monster hop has taken a new form. The same all-star cast of New Zealand grown Nelson Sauvin and Rakau hops, now shrouded in haze. Juicy grapefruit, passionfruit and dank resin, fused in a swirling otherworldly Hazy IPA. The beast is back.\r\n\r\nArt By - Tim Gibson",
     "rating_score": 3.89917,
     "rating_count": 3004,
+    "brewery_name": "Garage Project"
+  },
+  "6960882": {
+    "beer_id": 6960882,
+    "beer_name": "Hello Sunshine",
+    "beer_label": "https://assets.untappd.com/site/beer_logos/beer-6960882_9a6c8_sm.jpeg",
+    "beer_label_hd": "https://assets.untappd.com/site/beer_logos_hd/beer-6960882_9a6c8_hd.jpeg",
+    "beer_style": "IPA - New England / Hazy",
+    "beer_abv": 6.5,
+    "beer_ibu": 0,
+    "beer_description": "Seeker are swinging into town and they’ve brought the blue skies with them. Hello Sunshine, juicy lush IPA, loaded with white wheat, plump oats and a radiant blend of Motueka, Eclipse & Dolcita. Smooth, glowing golden haze, packed with sun soaked peach, nectarine, tangerine, coconut and pineapple cream. Let the sunshine in!",
+    "rating_score": 3.92338,
+    "rating_count": 201,
     "brewery_name": "Garage Project"
   },
   "72651": {
