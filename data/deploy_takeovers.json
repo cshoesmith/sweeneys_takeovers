@@ -11755,9 +11755,9 @@
     "breweries": [
       "Garage Project"
     ],
-    "checkins": 46,
+    "checkins": 53,
     "unique_beers": 15,
-    "total_checkins_that_week": 46,
+    "total_checkins_that_week": 53,
     "share_pct": 100.0,
     "beers": [
       "Black Milk",
@@ -11994,12 +11994,12 @@
         "username": "mw1414",
         "display_name": "Wardy",
         "avatar_url": "https://assets.untappd.com/profile/2caea8705d6907872756375e01ff15bb_300x300.jpg",
-        "checked": 7,
+        "checked": 8,
         "total": 15,
-        "pct": 46.7,
+        "pct": 53.3,
         "day_counts": [
           0,
-          7,
+          8,
           0,
           0
         ],
