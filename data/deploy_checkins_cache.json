@@ -2,6 +2,38 @@
   "venue_id": 107565,
   "checkins": [
     {
+      "checkin_id": 1622245503,
+      "created_at": "Fri, 18 Dec 2026 11:18:28 +0000",
+      "user": "Redbhoy",
+      "checkin_comment": "Armpit, Armpit, Armpit. Fucking dank and hazy. Well played.",
+      "beer_name": "Fugu Milkshake",
+      "beer_id": 7696941,
+      "beer_label": "https://assets.untappd.com/site/beer_logos/beer-7696941_15501_sm.jpeg",
+      "beer_style": "IPA - Imperial / Double Milkshake",
+      "beer_abv": 8,
+      "beer_auth_rating": null,
+      "beer_active": 1,
+      "brewery_name": "Garage Project",
+      "brewery_id": 14539,
+      "rating": 4.25
+    },
+    {
+      "checkin_id": 1622245220,
+      "created_at": "Fri, 18 Dec 2026 11:12:40 +0000",
+      "user": "Redbhoy",
+      "checkin_comment": "FMD this is dry. I like the style, but this is maybe too herbaceous for your lad here.",
+      "beer_name": "Chance, Luck & Magic 2025",
+      "beer_id": 6794919,
+      "beer_label": "https://assets.untappd.com/site/beer_logos/beer-6794919_784e2_sm.jpeg",
+      "beer_style": "Wild Ale - Other",
+      "beer_abv": 8,
+      "beer_auth_rating": null,
+      "beer_active": 1,
+      "brewery_name": "Garage Project",
+      "brewery_id": 14539,
+      "rating": 3.25
+    },
+    {
       "checkin_id": 1622243240,
       "created_at": "Fri, 18 Dec 2026 10:19:57 +0000",
       "user": "SeamusH",
