@@ -11755,12 +11755,14 @@
     "breweries": [
       "Garage Project"
     ],
-    "checkins": 34,
-    "unique_beers": 13,
-    "total_checkins_that_week": 34,
+    "checkins": 39,
+    "unique_beers": 15,
+    "total_checkins_that_week": 39,
     "share_pct": 100.0,
     "beers": [
+      "Black Milk",
       "Blunt Scythe",
+      "Bush Bash",
       "Chance, Luck & Magic 2025",
       "Dredge Last Cast",
       "FRESH IPA - DEC '26",
@@ -11776,6 +11778,20 @@
     ],
     "beer_details": [
       {
+        "beer_id": 6734848,
+        "beer_name": "Black Milk",
+        "beer_label": "https://assets.untappd.com/site/beer_logos/beer-6734848_c1ba4_sm.jpeg",
+        "beer_style": "Stout - Imperial / Double Milk",
+        "beer_abv": 8,
+        "beer_auth_rating": null,
+        "beer_label_hd": "https://assets.untappd.com/site/beer_logos_hd/beer-6734848_c1ba4_hd.jpeg",
+        "beer_ibu": 0,
+        "beer_description": "Full Cream Imperial Milk Stout. Plump Autumn barley, velvety oats, crystal and the darkest black malts, topped off with a decadent addition of creamy lactose milk sugar. We’ve brewed up a pitch perfect balance of delicate dark roast and smooth milk chocolate mocha sweetness. Pure, dark, delicious indulgence.",
+        "rating_score": 4.08345,
+        "rating_count": 586,
+        "brewery_name": "Garage Project"
+      },
+      {
         "beer_id": 7682776,
         "beer_name": "Blunt Scythe",
         "beer_label": "https://assets.untappd.com/site/beer_logos/beer-7682776_c4bff_sm.jpeg",
@@ -11787,6 +11803,20 @@
         "beer_description": "You shall reap what you sow. Blunt Scythe, Rye APA. US Chinook, Simcoe, Cascade and Strata hops bring punchy grapefruit citrus, warm spruce and a subtle hint of telltale cannabis resin, deftly balanced with juicy malt and a touch of rye spice. Don’t fear the Reaper.",
         "rating_score": 3.822,
         "rating_count": 100,
+        "brewery_name": "Garage Project"
+      },
+      {
+        "beer_id": 7616256,
+        "beer_name": "Bush Bash",
+        "beer_label": "https://assets.untappd.com/site/beer_logos/beer-7616256_6253f_sm.jpeg",
+        "beer_style": "IPA - American",
+        "beer_abv": 6,
+        "beer_auth_rating": null,
+        "beer_label_hd": "https://assets.untappd.com/site/beer_logos_hd/beer-7616256_6253f_hd.jpeg",
+        "beer_ibu": 0,
+        "beer_description": "Sanctuary Mountain Maungatautari, the world’s largest fenced eco-sanctuary, home to over 730 New Zealand native species. It’s an environmental success story, helping our most endangered species to not just survive but thrive. That’s something we can all get behind.\r\n \r\nBright IPA, brewed with fresh New Zealand grown malts and packed with Yakima Simcoe, Mosaic and Krush. For each can sold we’ll donate $2 directly to Sanctuary Mountain Maungatautari.\r\n\r\nSupporting a great environmental initiative never tasted better. Made possible with the generous support of Yakima Chief Hops and partners.",
+        "rating_score": 3.7867,
+        "rating_count": 297,
         "brewery_name": "Garage Project"
       },
       {
@@ -11961,41 +11991,41 @@
     "source": "heuristic",
     "member_results": [
       {
-        "username": "docta",
-        "display_name": "Doc",
-        "avatar_url": "https://assets.untappd.com/profile/12ac9bed5bacc11729f5f1cc1e14025c_300x300.jpg",
-        "checked": 1,
-        "total": 13,
-        "pct": 7.7,
+        "username": "mw1414",
+        "display_name": "Wardy",
+        "avatar_url": "https://assets.untappd.com/profile/2caea8705d6907872756375e01ff15bb_300x300.jpg",
+        "checked": 3,
+        "total": 15,
+        "pct": 20.0,
         "day_counts": [
           0,
-          1,
+          3,
           0,
           0
         ],
         "rank": 1
       },
       {
-        "username": "dapitz",
-        "display_name": "Darren Apitz",
-        "avatar_url": "https://untappd.s3.amazonaws.com/profile/dedcbb386e1153ea9c46341ee1a0aa32_thumb.jpg",
-        "checked": 0,
-        "total": 13,
-        "pct": 0.0,
+        "username": "docta",
+        "display_name": "Doc",
+        "avatar_url": "https://assets.untappd.com/profile/12ac9bed5bacc11729f5f1cc1e14025c_300x300.jpg",
+        "checked": 1,
+        "total": 15,
+        "pct": 6.7,
         "day_counts": [
           0,
-          0,
+          1,
           0,
           0
         ],
         "rank": 2
       },
       {
-        "username": "hiriser",
-        "display_name": "Willy",
-        "avatar_url": "https://untappd.s3.amazonaws.com/profile/69653f0b5f18fb5dc9818ab7fc7d62c3_thumb.JPG",
+        "username": "dapitz",
+        "display_name": "Darren Apitz",
+        "avatar_url": "https://untappd.s3.amazonaws.com/profile/dedcbb386e1153ea9c46341ee1a0aa32_thumb.jpg",
         "checked": 0,
-        "total": 13,
+        "total": 15,
         "pct": 0.0,
         "day_counts": [
           0,
@@ -12006,11 +12036,11 @@
         "rank": 3
       },
       {
-        "username": "jimmy-swings",
-        "display_name": "Jimmy Swings",
-        "avatar_url": "https://assets.untappd.com/profile/2aebee39cee3d45b495150c44eb6dd97_300x300.jpg",
+        "username": "hiriser",
+        "display_name": "Willy",
+        "avatar_url": "https://untappd.s3.amazonaws.com/profile/69653f0b5f18fb5dc9818ab7fc7d62c3_thumb.JPG",
         "checked": 0,
-        "total": 13,
+        "total": 15,
         "pct": 0.0,
         "day_counts": [
           0,
@@ -12021,11 +12051,11 @@
         "rank": 4
       },
       {
-        "username": "lightbeerking",
-        "display_name": "Chris S",
-        "avatar_url": "https://assets.untappd.com/profile/9f6572f935833e212595d33af5d8e0bc_300x300.jpg",
+        "username": "jimmy-swings",
+        "display_name": "Jimmy Swings",
+        "avatar_url": "https://assets.untappd.com/profile/2aebee39cee3d45b495150c44eb6dd97_300x300.jpg",
         "checked": 0,
-        "total": 13,
+        "total": 15,
         "pct": 0.0,
         "day_counts": [
           0,
@@ -12036,11 +12066,11 @@
         "rank": 5
       },
       {
-        "username": "mw1414",
-        "display_name": "Wardy",
-        "avatar_url": "https://assets.untappd.com/profile/2caea8705d6907872756375e01ff15bb_300x300.jpg",
+        "username": "lightbeerking",
+        "display_name": "Chris S",
+        "avatar_url": "https://assets.untappd.com/profile/9f6572f935833e212595d33af5d8e0bc_300x300.jpg",
         "checked": 0,
-        "total": 13,
+        "total": 15,
         "pct": 0.0,
         "day_counts": [
           0,
@@ -12055,7 +12085,7 @@
         "display_name": "Alen Pivo",
         "avatar_url": "https://assets.untappd.com/profile/137e84f4ad15bde4679712262e367639_300x300.jpg",
         "checked": 0,
-        "total": 13,
+        "total": 15,
         "pct": 0.0,
         "day_counts": [
           0,
