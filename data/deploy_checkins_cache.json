@@ -2,6 +2,38 @@
   "venue_id": 107565,
   "checkins": [
     {
+      "checkin_id": 1622436205,
+      "created_at": "Fri, 18 Dec 2026 22:04:44 +0000",
+      "user": "hyperfroth",
+      "checkin_comment": "",
+      "beer_name": "Resin Head",
+      "beer_id": 6655312,
+      "beer_label": "https://assets.untappd.com/site/beer_logos/beer-6655312_988d1_sm.jpeg",
+      "beer_style": "IPA - American",
+      "beer_abv": 7,
+      "beer_auth_rating": null,
+      "beer_active": 1,
+      "brewery_name": "Garage Project",
+      "brewery_id": 14539,
+      "rating": 3.75
+    },
+    {
+      "checkin_id": 1622435873,
+      "created_at": "Fri, 18 Dec 2026 22:03:57 +0000",
+      "user": "hyperfroth",
+      "checkin_comment": "",
+      "beer_name": "Blunt Scythe",
+      "beer_id": 7682776,
+      "beer_label": "https://assets.untappd.com/site/beer_logos/beer-7682776_c4bff_sm.jpeg",
+      "beer_style": "Pale Ale - American",
+      "beer_abv": 5.2,
+      "beer_auth_rating": null,
+      "beer_active": 1,
+      "brewery_name": "Garage Project",
+      "brewery_id": 14539,
+      "rating": 3.75
+    },
+    {
       "checkin_id": 1622246521,
       "created_at": "Fri, 18 Dec 2026 11:38:38 +0000",
       "user": "Redbhoy",
