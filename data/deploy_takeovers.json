@@ -11755,9 +11755,9 @@
     "breweries": [
       "Garage Project"
     ],
-    "checkins": 74,
-    "unique_beers": 17,
-    "total_checkins_that_week": 74,
+    "checkins": 78,
+    "unique_beers": 18,
+    "total_checkins_that_week": 78,
     "share_pct": 100.0,
     "beers": [
       "Black Milk",
@@ -11772,6 +11772,7 @@
       "Hazy Pernicious Weed",
       "Hāpi Daze",
       "Into the Dead - Our Dankest Daze",
+      "Los Gatos",
       "Nine Point",
       "Pernicious Weed",
       "Pickle Beer",
@@ -11948,6 +11949,20 @@
         "brewery_name": "Garage Project"
       },
       {
+        "beer_id": 5704685,
+        "beer_name": "Los Gatos",
+        "beer_label": "https://assets.untappd.com/site/beer_logos/beer-5704685_6b535_sm.jpeg",
+        "beer_style": "IPA - American",
+        "beer_abv": 6.5,
+        "beer_auth_rating": null,
+        "beer_label_hd": "https://assets.untappd.com/site/beer_logos_hd/beer-5704685_8549d_hd.jpeg",
+        "beer_ibu": 0,
+        "beer_description": "Los Gatos, ‘The Cats’ in Spanish, a road trip inspired homage to the ever evolving style that is Californian IPA. Brewed exclusively with Mosaic hops, it’s the bright colour of the Golden State, full of lush aroma and beguiling balance. A pure pint of laid back sunshine.\r\n\r\nArt by: Chris Costa ",
+        "rating_score": 3.93892,
+        "rating_count": 501,
+        "brewery_name": "Garage Project"
+      },
+      {
         "beer_id": 6757129,
         "beer_name": "Nine Point",
         "beer_label": "https://assets.untappd.com/site/beer_logos/beer-6757129_61a8d_sm.jpeg",
@@ -12024,12 +12039,12 @@
         "username": "mw1414",
         "display_name": "Wardy",
         "avatar_url": "https://assets.untappd.com/profile/2caea8705d6907872756375e01ff15bb_300x300.jpg",
-        "checked": 9,
-        "total": 17,
-        "pct": 52.9,
+        "checked": 10,
+        "total": 18,
+        "pct": 55.6,
         "day_counts": [
           0,
-          9,
+          10,
           0,
           0
         ],
@@ -12039,12 +12054,12 @@
         "username": "lightbeerking",
         "display_name": "Chris S",
         "avatar_url": "https://assets.untappd.com/profile/9f6572f935833e212595d33af5d8e0bc_300x300.jpg",
-        "checked": 4,
-        "total": 17,
-        "pct": 23.5,
+        "checked": 5,
+        "total": 18,
+        "pct": 27.8,
         "day_counts": [
           0,
-          4,
+          5,
           0,
           0
         ],
@@ -12055,8 +12070,8 @@
         "display_name": "Doc",
         "avatar_url": "https://assets.untappd.com/profile/12ac9bed5bacc11729f5f1cc1e14025c_300x300.jpg",
         "checked": 1,
-        "total": 17,
-        "pct": 5.9,
+        "total": 18,
+        "pct": 5.6,
         "day_counts": [
           0,
           1,
@@ -12070,7 +12085,7 @@
         "display_name": "Darren Apitz",
         "avatar_url": "https://untappd.s3.amazonaws.com/profile/dedcbb386e1153ea9c46341ee1a0aa32_thumb.jpg",
         "checked": 0,
-        "total": 17,
+        "total": 18,
         "pct": 0.0,
         "day_counts": [
           0,
@@ -12085,7 +12100,7 @@
         "display_name": "Willy",
         "avatar_url": "https://untappd.s3.amazonaws.com/profile/69653f0b5f18fb5dc9818ab7fc7d62c3_thumb.JPG",
         "checked": 0,
-        "total": 17,
+        "total": 18,
         "pct": 0.0,
         "day_counts": [
           0,
@@ -12100,7 +12115,7 @@
         "display_name": "Jimmy Swings",
         "avatar_url": "https://assets.untappd.com/profile/2aebee39cee3d45b495150c44eb6dd97_300x300.jpg",
         "checked": 0,
-        "total": 17,
+        "total": 18,
         "pct": 0.0,
         "day_counts": [
           0,
@@ -12115,7 +12130,7 @@
         "display_name": "Alen Pivo",
         "avatar_url": "https://assets.untappd.com/profile/137e84f4ad15bde4679712262e367639_300x300.jpg",
         "checked": 0,
-        "total": 17,
+        "total": 18,
         "pct": 0.0,
         "day_counts": [
           0,

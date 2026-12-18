@@ -6051,6 +6051,19 @@
     "rating_count": 232,
     "brewery_name": "Garage Project"
   },
+  "5704685": {
+    "beer_id": 5704685,
+    "beer_name": "Los Gatos",
+    "beer_label": "https://assets.untappd.com/site/beer_logos/beer-5704685_6b535_sm.jpeg",
+    "beer_label_hd": "https://assets.untappd.com/site/beer_logos_hd/beer-5704685_8549d_hd.jpeg",
+    "beer_style": "IPA - American",
+    "beer_abv": 6.5,
+    "beer_ibu": 0,
+    "beer_description": "Los Gatos, ‘The Cats’ in Spanish, a road trip inspired homage to the ever evolving style that is Californian IPA. Brewed exclusively with Mosaic hops, it’s the bright colour of the Golden State, full of lush aroma and beguiling balance. A pure pint of laid back sunshine.\r\n\r\nArt by: Chris Costa ",
+    "rating_score": 3.93892,
+    "rating_count": 501,
+    "brewery_name": "Garage Project"
+  },
   "6757129": {
     "beer_id": 6757129,
     "beer_name": "Nine Point",
