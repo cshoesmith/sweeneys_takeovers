@@ -6064,6 +6064,19 @@
     "rating_count": 33336,
     "brewery_name": "Garage Project"
   },
+  "4004935": {
+    "beer_id": 4004935,
+    "beer_name": "Pickle Beer",
+    "beer_label": "https://assets.untappd.com/site/beer_logos/beer-4004935_8515e_sm.jpeg",
+    "beer_label_hd": "https://assets.untappd.com/site/beer_logos_hd/beer-4004935_7d67d_hd.jpeg",
+    "beer_style": "Sour - Tomato / Vegetable Gose",
+    "beer_abv": 4.3,
+    "beer_ibu": 0,
+    "beer_description": "A clean, refreshing sour beer inspired by the burger’s classic companion - the dill pickle. Naturally kettle soured and infused with cucumber, dill, and pickle spice. This quirky refreshing beer would be the perfect playmate for the classic cheese burger, fish burger or any other pickle loving burger offering.",
+    "rating_score": 3.60494,
+    "rating_count": 5262,
+    "brewery_name": "Garage Project"
+  },
   "6655312": {
     "beer_id": 6655312,
     "beer_name": "Resin Head",
