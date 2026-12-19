@@ -2,6 +2,22 @@
   "venue_id": 107565,
   "checkins": [
     {
+      "checkin_id": 1622771481,
+      "created_at": "Sat, 19 Dec 2026 20:45:51 +0000",
+      "user": "gunnafan",
+      "checkin_comment": "",
+      "beer_name": "Chance, Luck & Magic 2025",
+      "beer_id": 6794919,
+      "beer_label": "https://assets.untappd.com/site/beer_logos/beer-6794919_784e2_sm.jpeg",
+      "beer_style": "Wild Ale - Other",
+      "beer_abv": 8,
+      "beer_auth_rating": null,
+      "beer_active": 1,
+      "brewery_name": "Garage Project",
+      "brewery_id": 14539,
+      "rating": 3.75
+    },
+    {
       "checkin_id": 1622544356,
       "created_at": "Sat, 19 Dec 2026 07:30:42 +0000",
       "user": "Binnifer",
