@@ -11757,8 +11757,8 @@
     ],
     "checkins": 100,
     "unique_beers": 20,
-    "total_checkins_that_week": 100,
-    "share_pct": 100.0,
+    "total_checkins_that_week": 101,
+    "share_pct": 99.0,
     "beers": [
       "Black Milk",
       "Blunt Scythe",
