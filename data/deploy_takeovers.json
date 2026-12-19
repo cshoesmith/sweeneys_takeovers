@@ -11755,9 +11755,9 @@
     "breweries": [
       "Garage Project"
     ],
-    "checkins": 90,
+    "checkins": 91,
     "unique_beers": 20,
-    "total_checkins_that_week": 90,
+    "total_checkins_that_week": 91,
     "share_pct": 100.0,
     "beers": [
       "Black Milk",
@@ -12096,6 +12096,21 @@
         "rank": 2
       },
       {
+        "username": "dapitz",
+        "display_name": "Darren Apitz",
+        "avatar_url": "https://untappd.s3.amazonaws.com/profile/dedcbb386e1153ea9c46341ee1a0aa32_thumb.jpg",
+        "checked": 1,
+        "total": 20,
+        "pct": 5.0,
+        "day_counts": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "rank": 3
+      },
+      {
         "username": "docta",
         "display_name": "Doc",
         "avatar_url": "https://assets.untappd.com/profile/12ac9bed5bacc11729f5f1cc1e14025c_300x300.jpg",
@@ -12105,21 +12120,6 @@
         "day_counts": [
           0,
           1,
-          0,
-          0
-        ],
-        "rank": 3
-      },
-      {
-        "username": "dapitz",
-        "display_name": "Darren Apitz",
-        "avatar_url": "https://untappd.s3.amazonaws.com/profile/dedcbb386e1153ea9c46341ee1a0aa32_thumb.jpg",
-        "checked": 0,
-        "total": 20,
-        "pct": 0.0,
-        "day_counts": [
-          0,
-          0,
           0,
           0
         ],
