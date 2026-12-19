@@ -11755,9 +11755,9 @@
     "breweries": [
       "Garage Project"
     ],
-    "checkins": 91,
+    "checkins": 100,
     "unique_beers": 20,
-    "total_checkins_that_week": 91,
+    "total_checkins_that_week": 100,
     "share_pct": 100.0,
     "beers": [
       "Black Milk",
@@ -12099,16 +12099,31 @@
         "username": "dapitz",
         "display_name": "Darren Apitz",
         "avatar_url": "https://untappd.s3.amazonaws.com/profile/dedcbb386e1153ea9c46341ee1a0aa32_thumb.jpg",
-        "checked": 1,
+        "checked": 6,
         "total": 20,
-        "pct": 5.0,
+        "pct": 30.0,
         "day_counts": [
           0,
           0,
-          1,
+          6,
           0
         ],
         "rank": 3
+      },
+      {
+        "username": "jimmy-swings",
+        "display_name": "Jimmy Swings",
+        "avatar_url": "https://assets.untappd.com/profile/2aebee39cee3d45b495150c44eb6dd97_300x300.jpg",
+        "checked": 4,
+        "total": 20,
+        "pct": 20.0,
+        "day_counts": [
+          0,
+          4,
+          0,
+          0
+        ],
+        "rank": 4
       },
       {
         "username": "docta",
@@ -12123,27 +12138,12 @@
           0,
           0
         ],
-        "rank": 4
+        "rank": 5
       },
       {
         "username": "hiriser",
         "display_name": "Willy",
         "avatar_url": "https://untappd.s3.amazonaws.com/profile/69653f0b5f18fb5dc9818ab7fc7d62c3_thumb.JPG",
-        "checked": 0,
-        "total": 20,
-        "pct": 0.0,
-        "day_counts": [
-          0,
-          0,
-          0,
-          0
-        ],
-        "rank": 5
-      },
-      {
-        "username": "jimmy-swings",
-        "display_name": "Jimmy Swings",
-        "avatar_url": "https://assets.untappd.com/profile/2aebee39cee3d45b495150c44eb6dd97_300x300.jpg",
         "checked": 0,
         "total": 20,
         "pct": 0.0,
