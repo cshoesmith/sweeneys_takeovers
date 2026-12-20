@@ -2,6 +2,38 @@
   "venue_id": 107565,
   "checkins": [
     {
+      "checkin_id": 1622952526,
+      "created_at": "Sun, 20 Dec 2026 12:19:49 +0000",
+      "user": "Bobdylanlovesbeer",
+      "checkin_comment": "So many beautiful old buildings in Sydney. Super beer.",
+      "beer_name": "Into the Dead - Our Dankest Daze",
+      "beer_id": 6837368,
+      "beer_label": "https://assets.untappd.com/site/beer_logos/beer-6837368_b54e1_sm.jpeg",
+      "beer_style": "IPA - American",
+      "beer_abv": 6,
+      "beer_auth_rating": null,
+      "beer_active": 1,
+      "brewery_name": "Garage Project",
+      "brewery_id": 14539,
+      "rating": 4.25
+    },
+    {
+      "checkin_id": 1622948661,
+      "created_at": "Sun, 20 Dec 2026 11:39:36 +0000",
+      "user": "Bobdylanlovesbeer",
+      "checkin_comment": "Photo at the last country music joint. Found a lovely rooftop place round the corner from our digs with great beer! 🏆 This is a ripper IPA.",
+      "beer_name": "Bush Bash",
+      "beer_id": 7616256,
+      "beer_label": "https://assets.untappd.com/site/beer_logos/beer-7616256_6253f_sm.jpeg",
+      "beer_style": "IPA - American",
+      "beer_abv": 6,
+      "beer_auth_rating": null,
+      "beer_active": 1,
+      "brewery_name": "Garage Project",
+      "brewery_id": 14539,
+      "rating": 4.25
+    },
+    {
       "checkin_id": 1622934447,
       "created_at": "Sun, 20 Dec 2026 07:06:47 +0000",
       "user": "Kempy72",
