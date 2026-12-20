@@ -2,6 +2,22 @@
   "venue_id": 107565,
   "checkins": [
     {
+      "checkin_id": 1622934447,
+      "created_at": "Sun, 20 Dec 2026 07:06:47 +0000",
+      "user": "Kempy72",
+      "checkin_comment": "Sweet and strong, very smooth. Chocolate flavoured and a subtle fruitiness.",
+      "beer_name": "Nine Point",
+      "beer_id": 6757129,
+      "beer_label": "https://assets.untappd.com/site/beer_logos/beer-6757129_61a8d_sm.jpeg",
+      "beer_style": "Porter - Imperial / Double Baltic",
+      "beer_abv": 9,
+      "beer_auth_rating": null,
+      "beer_active": 1,
+      "brewery_name": "Garage Project",
+      "brewery_id": 14539,
+      "rating": 5
+    },
+    {
       "checkin_id": 1622925072,
       "created_at": "Sun, 20 Dec 2026 04:30:47 +0000",
       "user": "kirkwoodj",
