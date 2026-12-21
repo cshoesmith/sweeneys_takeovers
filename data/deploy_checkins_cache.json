@@ -2,6 +2,22 @@
   "venue_id": 107565,
   "checkins": [
     {
+      "checkin_id": 1623184769,
+      "created_at": "Mon, 21 Dec 2026 08:45:40 +0000",
+      "user": "Bobdylanlovesbeer",
+      "checkin_comment": "Paul Kelly was wrong about Sydney",
+      "beer_name": "Bayreuther Hell",
+      "beer_id": 116296,
+      "beer_label": "https://assets.untappd.com/site/beer_logos/beer-116296_2dfe1_sm.jpeg",
+      "beer_style": "Lager - Helles",
+      "beer_abv": 4.9,
+      "beer_auth_rating": null,
+      "beer_active": 1,
+      "brewery_name": "Bayreuther Bierbrauerei",
+      "brewery_id": 11687,
+      "rating": 2.75
+    },
+    {
       "checkin_id": 1623183732,
       "created_at": "Mon, 21 Dec 2026 08:05:57 +0000",
       "user": "tanjalang",
