@@ -2,6 +2,22 @@
   "venue_id": 107565,
   "checkins": [
     {
+      "checkin_id": 1623350457,
+      "created_at": "Tue, 22 Dec 2026 08:07:24 +0000",
+      "user": "LightBeerking",
+      "checkin_comment": "Damn good",
+      "beer_name": "Four Seasons - Spring (2026)",
+      "beer_id": 6845720,
+      "beer_label": "https://assets.untappd.com/site/beer_logos/beer-6845720_8a5ea_sm.jpeg",
+      "beer_style": "IPA - Quadruple",
+      "beer_abv": 12.5,
+      "beer_auth_rating": null,
+      "beer_active": 1,
+      "brewery_name": "Hawkers Beer",
+      "brewery_id": 184662,
+      "rating": 4
+    },
+    {
       "checkin_id": 1623348910,
       "created_at": "Tue, 22 Dec 2026 07:06:36 +0000",
       "user": "barrman",
