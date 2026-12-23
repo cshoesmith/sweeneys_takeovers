@@ -2,6 +2,22 @@
   "venue_id": 107565,
   "checkins": [
     {
+      "checkin_id": 1623553309,
+      "created_at": "Wed, 23 Dec 2026 06:45:23 +0000",
+      "user": "Ossie1972",
+      "checkin_comment": "Average decent",
+      "beer_name": "Good Shout Hazy",
+      "beer_id": 6852860,
+      "beer_label": "https://assets.untappd.com/site/beer_logos/beer-6852860_783ed_sm.jpeg",
+      "beer_style": "IPA - New England / Hazy",
+      "beer_abv": 4,
+      "beer_auth_rating": null,
+      "beer_active": 1,
+      "brewery_name": "Garage Project",
+      "brewery_id": 14539,
+      "rating": 3.75
+    },
+    {
       "checkin_id": 1623551261,
       "created_at": "Wed, 23 Dec 2026 05:46:45 +0000",
       "user": "mw1414",
