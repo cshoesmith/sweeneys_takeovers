@@ -2,6 +2,22 @@
   "venue_id": 107565,
   "checkins": [
     {
+      "checkin_id": 1623547429,
+      "created_at": "Wed, 23 Dec 2026 04:22:58 +0000",
+      "user": "Pjjm1971",
+      "checkin_comment": "",
+      "beer_name": "Four Seasons - Summer (2026)",
+      "beer_id": 7682615,
+      "beer_label": "https://assets.untappd.com/site/beer_logos/beer-7682615_e1efe_sm.jpeg",
+      "beer_style": "IPA - American",
+      "beer_abv": 9,
+      "beer_auth_rating": null,
+      "beer_active": 1,
+      "brewery_name": "Hawkers Beer",
+      "brewery_id": 184662,
+      "rating": 4.25
+    },
+    {
       "checkin_id": 1623532005,
       "created_at": "Wed, 23 Dec 2026 01:54:28 +0000",
       "user": "arunskariah",
