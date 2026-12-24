@@ -2,6 +2,22 @@
   "venue_id": 107565,
   "checkins": [
     {
+      "checkin_id": 1623804121,
+      "created_at": "Thu, 24 Dec 2026 02:10:19 +0000",
+      "user": "Gunter_72",
+      "checkin_comment": "Made it... starting with the 'small' beer...couple of big boppas on tap. Bonus sausage sizzle FTW! 💥🌭🍻",
+      "beer_name": "Citra & Mosaic IPA",
+      "beer_id": 2799980,
+      "beer_label": "https://assets.untappd.com/site/beer_logos/beer-2799980_726a8_sm.jpeg",
+      "beer_style": "IPA - American",
+      "beer_abv": 7.2,
+      "beer_auth_rating": null,
+      "beer_active": 1,
+      "brewery_name": "Dad & Dave's Brewing",
+      "brewery_id": 34849,
+      "rating": 4.25
+    },
+    {
       "checkin_id": 1623557879,
       "created_at": "Wed, 23 Dec 2026 09:12:25 +0000",
       "user": "mw1414",
