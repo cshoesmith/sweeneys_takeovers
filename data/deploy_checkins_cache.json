@@ -2,6 +2,38 @@
   "venue_id": 107565,
   "checkins": [
     {
+      "checkin_id": 1624893324,
+      "created_at": "Sun, 27 Dec 2026 08:53:11 +0000",
+      "user": "Shaylaaa",
+      "checkin_comment": "Sweet malty aroma. Very smooth on entry with light carbonation and rich malt flavor. Zero bitterness or booziness. Well-balanced throughout, leaving a very pleasant and comfortable drinking experience.",
+      "beer_name": "Pale Ale",
+      "beer_id": 16407,
+      "beer_label": "https://assets.untappd.com/site/beer_logos/beer-16407_ea306_sm.jpeg",
+      "beer_style": "Pale Ale - American",
+      "beer_abv": 5.1,
+      "beer_auth_rating": null,
+      "beer_active": 1,
+      "brewery_name": "4 Pines Brewing Company",
+      "brewery_id": 4254,
+      "rating": 3.75
+    },
+    {
+      "checkin_id": 1624893239,
+      "created_at": "Sun, 27 Dec 2026 08:50:56 +0000",
+      "user": "Shaylaaa",
+      "checkin_comment": "Pungent, funky sour plum aroma with notes of over-fermentation. Smooth, thick mouthfeel with a heavy, spirit-like booziness rather than maltiness. Well-balanced sweet and sour profile with almost no wateriness. Boozy finish.",
+      "beer_name": "Apple & Sour Cherry Cider",
+      "beer_id": 5311242,
+      "beer_label": "https://assets.untappd.com/site/beer_logos/beer-5311242_f8dac_sm.jpeg",
+      "beer_style": "Cider - Other Fruit",
+      "beer_abv": 8,
+      "beer_auth_rating": null,
+      "beer_active": 1,
+      "brewery_name": "The Apple Thief",
+      "brewery_id": 21796,
+      "rating": 3.5
+    },
+    {
       "checkin_id": 1624846856,
       "created_at": "Sun, 27 Dec 2026 01:07:30 +0000",
       "user": "Redbhoy",
