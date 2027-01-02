@@ -2,6 +2,22 @@
   "venue_id": 107565,
   "checkins": [
     {
+      "checkin_id": 1626637933,
+      "created_at": "Sat, 02 Jan 2027 05:10:27 +0000",
+      "user": "craigmoro",
+      "checkin_comment": "",
+      "beer_name": "Cirrus Hazy Pale Ale",
+      "beer_id": 7211705,
+      "beer_label": "https://assets.untappd.com/site/assets/images/temp/badge-beer-default.png",
+      "beer_style": "Pale Ale - New England / Hazy",
+      "beer_abv": 5.3,
+      "beer_auth_rating": null,
+      "beer_active": 1,
+      "brewery_name": "Molly Rose Brewing",
+      "brewery_id": 374168,
+      "rating": 3.5
+    },
+    {
       "checkin_id": 1626632982,
       "created_at": "Sat, 02 Jan 2027 03:57:20 +0000",
       "user": "dapitz",
