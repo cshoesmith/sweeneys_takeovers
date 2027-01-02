@@ -1,16 +1,16 @@
 {
   "venue_id": 107565,
-  "total_checkins": 4665,
+  "total_checkins": 4669,
   "oldest_checkin_id": 1556952516,
   "oldest_date": "Fri, 06 Mar 2026 02:11:58 +0000",
-  "newest_date": "Sat, 02 Jan 2027 02:18:02 +0000",
+  "newest_date": "Sat, 02 Jan 2027 02:58:25 +0000",
   "has_token": false,
-  "refreshed_at_unix": 1798856584,
-  "refreshed_at": "2027-01-02T02:23:04+00:00",
-  "build_label": "1798856584",
+  "refreshed_at_unix": 1798860094,
+  "refreshed_at": "2027-01-02T03:21:34+00:00",
+  "build_label": "1798860094",
   "refresh_source": "github-actions",
   "error_history": [],
-  "latest_checkin_at": "Sat, 02 Jan 2027 02:18:02 +0000",
+  "latest_checkin_at": "Sat, 02 Jan 2027 02:58:25 +0000",
   "warning_after_minutes": 90,
   "stale_after_minutes": 180
 }

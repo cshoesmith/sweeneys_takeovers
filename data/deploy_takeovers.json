@@ -12171,5 +12171,184 @@
         "rank": 7
       }
     ]
+  },
+  {
+    "date": "2026-12-31",
+    "brewery": "Molly Rose Brewing",
+    "breweries": [
+      "Molly Rose Brewing"
+    ],
+    "checkins": 4,
+    "unique_beers": 4,
+    "total_checkins_that_week": 6,
+    "share_pct": 66.7,
+    "beers": [
+      "Cirrus Hazy Pale Ale",
+      "Festbier",
+      "NZ IP-YAY",
+      "Pare Pair Pear - Pear Saison"
+    ],
+    "beer_details": [
+      {
+        "beer_id": 7211705,
+        "beer_name": "Cirrus Hazy Pale Ale",
+        "beer_label": "https://assets.untappd.com/site/beer_logos/beer-6515633_e349a_sm.jpeg",
+        "beer_style": "Pale Ale - New England / Hazy",
+        "beer_abv": 5.3,
+        "beer_auth_rating": null,
+        "beer_label_hd": "https://assets.untappd.com/site/assets/images/temp/badge-beer-default.png",
+        "beer_ibu": 0,
+        "rating_score": 3.57885,
+        "rating_count": 26,
+        "brewery_name": "Molly Rose Brewing",
+        "brewery_country": "Australia",
+        "beer_page_url": "https://untappd.com/b/molly-rose-brewing-cirrus-hazy-pale-ale/7211705"
+      },
+      {
+        "beer_id": 7610422,
+        "beer_name": "Festbier",
+        "beer_label": "https://assets.untappd.com/site/brewery_logos/brewery-374168_d9a4a.jpeg",
+        "beer_style": "Festbier",
+        "beer_abv": 5.3,
+        "beer_auth_rating": null,
+        "beer_label_hd": "https://assets.untappd.com/site/assets/images/temp/badge-beer-default.png",
+        "beer_ibu": 0,
+        "beer_description": "Crisp and biscuit up front,  herbal spicy finish",
+        "rating_score": 0,
+        "rating_count": 8,
+        "brewery_name": "Molly Rose Brewing"
+      },
+      {
+        "beer_id": 7735707,
+        "beer_name": "NZ IP-YAY",
+        "beer_label": "https://assets.untappd.com/site/beer_logos/beer-5011960_26fce_sm.jpeg",
+        "beer_style": "IPA - New Zealand",
+        "beer_abv": 6.8,
+        "beer_auth_rating": null,
+        "beer_label_hd": "https://assets.untappd.com/site/assets/images/temp/badge-beer-default.png",
+        "beer_ibu": 0,
+        "rating_score": 3.94667,
+        "rating_count": 15,
+        "brewery_name": "Molly Rose Brewing",
+        "brewery_country": "Australia",
+        "beer_page_url": "https://untappd.com/b/molly-rose-brewing-nz-ip-yay/7735707"
+      },
+      {
+        "beer_id": 6062598,
+        "beer_name": "Pare Pair Pear - Pear Saison",
+        "beer_label": "https://assets.untappd.com/site/assets/images/temp/badge-beer-default.png",
+        "beer_style": "Farmhouse Ale - Saison",
+        "beer_abv": 5.9,
+        "beer_auth_rating": null
+      }
+    ],
+    "source": "heuristic",
+    "member_results": [
+      {
+        "username": "dapitz",
+        "display_name": "Darren Apitz",
+        "avatar_url": "https://untappd.s3.amazonaws.com/profile/dedcbb386e1153ea9c46341ee1a0aa32_thumb.jpg",
+        "checked": 4,
+        "total": 4,
+        "pct": 100.0,
+        "day_counts": [
+          0,
+          0,
+          4,
+          0
+        ],
+        "rank": 1
+      },
+      {
+        "username": "docta",
+        "display_name": "Doc",
+        "avatar_url": "https://assets.untappd.com/profile/12ac9bed5bacc11729f5f1cc1e14025c_300x300.jpg",
+        "checked": 0,
+        "total": 4,
+        "pct": 0.0,
+        "day_counts": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "rank": 2
+      },
+      {
+        "username": "hiriser",
+        "display_name": "Willy",
+        "avatar_url": "https://untappd.s3.amazonaws.com/profile/69653f0b5f18fb5dc9818ab7fc7d62c3_thumb.JPG",
+        "checked": 0,
+        "total": 4,
+        "pct": 0.0,
+        "day_counts": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "rank": 3
+      },
+      {
+        "username": "jimmy-swings",
+        "display_name": "Jimmy Swings",
+        "avatar_url": "https://assets.untappd.com/profile/2aebee39cee3d45b495150c44eb6dd97_300x300.jpg",
+        "checked": 0,
+        "total": 4,
+        "pct": 0.0,
+        "day_counts": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "rank": 4
+      },
+      {
+        "username": "lightbeerking",
+        "display_name": "Chris S",
+        "avatar_url": "https://assets.untappd.com/profile/9f6572f935833e212595d33af5d8e0bc_300x300.jpg",
+        "checked": 0,
+        "total": 4,
+        "pct": 0.0,
+        "day_counts": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "rank": 5
+      },
+      {
+        "username": "mw1414",
+        "display_name": "Wardy",
+        "avatar_url": "https://assets.untappd.com/profile/2caea8705d6907872756375e01ff15bb_300x300.jpg",
+        "checked": 0,
+        "total": 4,
+        "pct": 0.0,
+        "day_counts": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "rank": 6
+      },
+      {
+        "username": "pivo_king",
+        "display_name": "Alen Pivo",
+        "avatar_url": "https://assets.untappd.com/profile/137e84f4ad15bde4679712262e367639_300x300.jpg",
+        "checked": 0,
+        "total": 4,
+        "pct": 0.0,
+        "day_counts": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "rank": 7
+      }
+    ]
   }
 ]
