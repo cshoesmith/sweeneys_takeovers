@@ -2,6 +2,38 @@
   "venue_id": 107565,
   "checkins": [
     {
+      "checkin_id": 1626648235,
+      "created_at": "Sat, 02 Jan 2027 09:49:18 +0000",
+      "user": "ajaypatelnz",
+      "checkin_comment": "Cheers @The_Rural_Juror 🇦🇺🍺",
+      "beer_name": "Old Speckled Hen",
+      "beer_id": 7220745,
+      "beer_label": "https://assets.untappd.com/site/assets/images/temp/badge-beer-default.png",
+      "beer_style": "Pale Ale - English",
+      "beer_abv": 4.8,
+      "beer_auth_rating": null,
+      "beer_active": 1,
+      "brewery_name": "Greene King",
+      "brewery_id": 612,
+      "rating": 3.75
+    },
+    {
+      "checkin_id": 1626647569,
+      "created_at": "Sat, 02 Jan 2027 09:32:18 +0000",
+      "user": "Chucky_Falcon",
+      "checkin_comment": "Pony Bear not Hop Bear. Can't even buy a middy but 200ml is close enough. \n\nBarley wine is hit and miss in my experience. I think aged is better. This ONE was ok. Sparkling and alive, great on a sunny afternoon to see it and experience it.",
+      "beer_name": "Hop Bear",
+      "beer_id": 7610254,
+      "beer_label": "https://assets.untappd.com/site/assets/images/temp/badge-beer-default.png",
+      "beer_style": "Barleywine - American",
+      "beer_abv": 11,
+      "beer_auth_rating": null,
+      "beer_active": 1,
+      "brewery_name": "Akasha Brewing Company",
+      "brewery_id": 188552,
+      "rating": 3.5
+    },
+    {
       "checkin_id": 1626645708,
       "created_at": "Sat, 02 Jan 2027 08:38:15 +0000",
       "user": "MattDT",
