@@ -6195,5 +6195,18 @@
     "brewery_name": "Molly Rose Brewing",
     "brewery_country": "Australia",
     "beer_page_url": "https://untappd.com/b/molly-rose-brewing-nz-ip-yay/7735707"
+  },
+  "6062598": {
+    "beer_id": 6062598,
+    "beer_name": "Pare Pair Pear - Pear Saison",
+    "beer_label": "https://assets.untappd.com/site/brewery_logos/brewery-374168_d9a4a.jpeg",
+    "beer_label_hd": "https://assets.untappd.com/site/assets/images/temp/badge-beer-default.png",
+    "beer_style": "Farmhouse Ale - Saison",
+    "beer_abv": 5.9,
+    "beer_ibu": 0,
+    "beer_description": "A colourful mix of Packham & Bosc pears spent autumn and winter aging in a barrel fermented saison. Beautiful, bright, crisp and refreshing and very much a saison for the season. ",
+    "rating_score": 3.70769,
+    "rating_count": 78,
+    "brewery_name": "Molly Rose Brewing"
   }
 }
