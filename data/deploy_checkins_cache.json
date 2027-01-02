@@ -2,6 +2,38 @@
   "venue_id": 107565,
   "checkins": [
     {
+      "checkin_id": 1626640226,
+      "created_at": "Sat, 02 Jan 2027 06:01:44 +0000",
+      "user": "bzodonnell",
+      "checkin_comment": "",
+      "beer_name": "NZ IP-YAY",
+      "beer_id": 7735707,
+      "beer_label": "https://assets.untappd.com/site/assets/images/temp/badge-beer-default.png",
+      "beer_style": "IPA - New Zealand",
+      "beer_abv": 6.8,
+      "beer_auth_rating": null,
+      "beer_active": 1,
+      "brewery_name": "Molly Rose Brewing",
+      "brewery_id": 374168,
+      "rating": 4
+    },
+    {
+      "checkin_id": 1626639382,
+      "created_at": "Sat, 02 Jan 2027 05:41:16 +0000",
+      "user": "craigmoro",
+      "checkin_comment": "",
+      "beer_name": "HOMEGROWN",
+      "beer_id": 7682842,
+      "beer_label": "https://assets.untappd.com/site/beer_logos/beer-7682842_66a38_sm.jpeg",
+      "beer_style": "Pilsner - Other",
+      "beer_abv": 5.8,
+      "beer_auth_rating": null,
+      "beer_active": 1,
+      "brewery_name": "One Drop Brewing Co",
+      "brewery_id": 418812,
+      "rating": 3.5
+    },
+    {
       "checkin_id": 1626637933,
       "created_at": "Sat, 02 Jan 2027 05:10:27 +0000",
       "user": "craigmoro",
