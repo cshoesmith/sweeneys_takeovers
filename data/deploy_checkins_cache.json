@@ -2,6 +2,22 @@
   "venue_id": 107565,
   "checkins": [
     {
+      "checkin_id": 1626641539,
+      "created_at": "Sat, 02 Jan 2027 06:34:47 +0000",
+      "user": "bzodonnell",
+      "checkin_comment": "",
+      "beer_name": "Hop Bear",
+      "beer_id": 7610254,
+      "beer_label": "https://assets.untappd.com/site/assets/images/temp/badge-beer-default.png",
+      "beer_style": "Barleywine - American",
+      "beer_abv": 11,
+      "beer_auth_rating": null,
+      "beer_active": 1,
+      "brewery_name": "Akasha Brewing Company",
+      "brewery_id": 188552,
+      "rating": 4.25
+    },
+    {
       "checkin_id": 1626640226,
       "created_at": "Sat, 02 Jan 2027 06:01:44 +0000",
       "user": "bzodonnell",
